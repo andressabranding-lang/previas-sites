@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selma Melo | S&amp;M Consultoria e Negócios</title>
+<meta name="claude:search" content="Landing page de alto padrão para uma corretora de imóveis em Alphaville, com apresentação dos imóveis à venda, galeria de fotos, perfil da corretora e formulário que abre conversa no WhatsApp. Visual minimalista em branco, grafite e vinho, inspirado em sites de lançamentos imobiliários de luxo.">
+<meta name="description" content="Selma Melo, S&M Consultoria e Negócios. Curadoria de apartamentos de alto padrão em Alphaville: Oka Mamoré e Complexo Gramercy Park.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: discreta, precisa, alto padrão; muito ar, poucas palavras
+   IDEA: o site de lançamento imobiliário de luxo (estrutura do CLARA), feito para uma corretora
+   PICTURE: as fotos reais dos imóveis em faixas de borda a borda; retrato da Selma em P&B
+   COLOUR/TYPE: branco, grafite #1c1b1a, vinho #5b2a2c; Jost leve em caixa alta espaçada + Cormorant itálico em detalhes
+   LAYOUT: hero cheio, blocos 50/50 alternados, faixa de imagem, galeria deslizante, contato vinho, rodapé grafite */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121110);--soft:light-dark(#f4f2ef,#1b1a19);--ink:light-dark(#1c1b1a,#eeeae4);--mute:light-dark(#6d6862,#a49d95);--line:light-dark(#dcd7d0,#3a3633);--wine:#5b2a2c;--wine-ink:light-dark(#5b2a2c,#d9a5a2);--char:#1c1b1a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.7 Jost,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,20px)}
+h1,h2,h3{font-weight:300;text-transform:uppercase;letter-spacing:.08em;line-height:1.2;margin:0;text-wrap:balance}
+h2{font-size:clamp(22px,2.6vw,30px)}
+.lead{color:var(--mute);text-transform:uppercase;letter-spacing:.08em;font-size:13px;line-height:1.9;max-width:44ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 28px;border:1px solid var(--wine-ink);color:var(--wine-ink);text-decoration:none;text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:400;background:none;cursor:pointer;transition:background .3s,color .3s}
+.btn:hover{background:var(--wine);color:#fff;border-color:var(--wine)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #c9a27a;outline-offset:3px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity 1s ease,transform 1s ease}.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px max(5vw,20px);color:#fff;transition:background .4s,padding .4s}
+.nav.solid{background:rgba(28,27,26,.92);backdrop-filter:blur(8px);padding-block:12px}
+.logo{font-size:22px;letter-spacing:.42em;text-decoration:none;font-weight:300;white-space:nowrap}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;text-transform:uppercase;letter-spacing:.14em;font-size:11px;opacity:.85}
+.nav ul a:hover{opacity:1}
+.menu{display:none;background:none;border:0;color:#fff;width:44px;height:44px;cursor:pointer}
+@media(max-width:860px){.menu{display:block}.nav ul{position:fixed;inset:64px 0 auto;flex-direction:column;gap:0;background:rgba(28,27,26,.97);padding:8px 0;display:none}.nav ul.open{display:flex}.nav ul a{display:block;padding:14px max(5vw,20px)}}
+.hero{position:relative;height:100svh;min-height:560px;display:grid;place-items:center;text-align:center;color:#fff;overflow:hidden;background:#2a2826}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.06);animation:zoom 14s ease-out forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,18,17,.55),rgba(20,18,17,.35) 45%,rgba(20,18,17,.7))}
+.hero .in{position:relative;z-index:1;padding:0 20px}
+.hero small{display:block;text-transform:uppercase;letter-spacing:.3em;font-size:11px;opacity:.9}
+.hero h1{font-size:clamp(40px,8vw,92px);letter-spacing:.32em;margin:18px 0 14px;padding-left:.32em}
+.hero p{margin:0;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(18px,2.2vw,24px);opacity:.92}
+.scroll-cue{position:absolute;bottom:28px;left:50%;z-index:1;width:1px;height:48px;background:rgba(255,255,255,.6)}
+</style>
+<header class="nav" id="nav">
+  <a class="logo" href="#topo">S&amp;M</a>
+  <button class="menu" id="menuBtn" aria-label="Abrir menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+  <ul id="menu">
+    <li><a href="#sobre">Sobre</a></li>
+    <li><a href="#imoveis">Imóveis</a></li>
+    <li><a href="#galeria">Galeria</a></li>
+    <li><a href="#selma">A corretora</a></li>
+    <li><a href="#alphaville">Alphaville</a></li>
+    <li><a href="#contato">Contato</a></li>
+  </ul>
+</header>
+
+<section class="hero" id="topo">
+  <img src="img/sala.jpg" alt="Sala ampla com piso de porcelanato e painel de madeira">
+  <div class="in">
+    <small>S&amp;M Consultoria e Negócios</small>
+    <h1>Selma Melo</h1>
+    <p>Imóveis de alto padrão em Alphaville</p>
+  </div>
+  <span class="scroll-cue" aria-hidden="true"></span>
+</section>
+
+<style>
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:center;padding-block:clamp(70px,10vw,140px)}
+.split .txt{display:grid;gap:22px;justify-items:start}
+.split .ph{aspect-ratio:4/5;overflow:hidden}
+.split .ph img{width:100%;height:100%;object-fit:cover}
+@media(max-width:760px){.split{grid-template-columns:1fr}.split .ph{order:-1}}
+</style>
+<section id="sobre" class="wrap split">
+  <div class="txt reveal">
+    <h2>Curadoria de imóveis<br>no melhor de Alphaville</h2>
+    <p class="lead">Apartamentos selecionados um a um, com atendimento pessoal do primeiro contato até a entrega das chaves.</p>
+    <a class="btn" href="#contato">Quero conhecer</a>
+  </div>
+  <div class="ph reveal"><img src="img/oka.jpg" alt="Fachada do edifício Oka Mamoré em Alphaville" loading="lazy"></div>
+</section>
+
+<style>
+.band-img{height:clamp(320px,62vh,640px);overflow:hidden;background:#2a2826}
+.band-img img{width:100%;height:100%;object-fit:cover;object-position:center 60%;filter:saturate(.85) brightness(.82)}
+</style>
+<div class="band-img" aria-hidden="true"><img src="img/cozinha.jpg" alt="" loading="lazy"></div>
+
+<style>
+.listings{padding-block:clamp(70px,10vw,140px);display:grid;gap:clamp(60px,8vw,110px)}
+.item{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:start}
+.item .txt{display:grid;gap:22px;justify-items:start}
+.facts{border-top:1px solid var(--line);margin:0;padding:0;list-style:none;text-align:center}
+.facts li{border-bottom:1px solid var(--line);padding:18px 8px;display:grid;gap:2px}
+.facts span{text-transform:uppercase;letter-spacing:.14em;font-size:11px;color:var(--mute)}
+.facts b{font-weight:400;color:var(--wine-ink);text-transform:uppercase;letter-spacing:.08em;font-size:14px}
+.note{font-size:13px;color:var(--mute);font-style:italic;text-align:center;margin:14px 0 0}
+@media(max-width:760px){.item{grid-template-columns:1fr}}
+</style>
+<section id="imoveis" class="wrap listings">
+  <article class="item reveal">
+    <div class="txt">
+      <h2>Oka Mamoré</h2>
+      <p class="lead">Torre de linhas orgânicas e varandas em ondas, com fachada assinada e paisagismo tropical. Um endereço contemporâneo para quem quer viver Alphaville com vista e privacidade.</p>
+      <a class="btn" href="#contato" data-imovel="Oka Mamoré">Quero visitar</a>
+    </div>
+    <div>
+      <ul class="facts">
+        <li><span>Localização</span><b>Alphaville · Barueri</b></li>
+        <li><span>Tipo</span><b>Apartamento à venda</b></li>
+        <li><span>Metragem e planta</span><b>Sob consulta</b></li>
+        <li><span>Valor</span><b>Sob consulta</b></li>
+      </ul>
+      <p class="note">Detalhes completos e visita agendada com a corretora</p>
+    </div>
+  </article>
+  <article class="item reveal">
+    <div class="txt">
+      <h2>Complexo Gramercy Park</h2>
+      <p class="lead">Apartamento pronto para morar, com marcenaria planejada, painéis em madeira, cozinha integrada em ilha, eletros de embutir e piso em porcelanato polido.</p>
+      <a class="btn" href="#contato" data-imovel="Gramercy Park">Quero visitar</a>
+    </div>
+    <div>
+      <ul class="facts">
+        <li><span>Localização</span><b>Alphaville · Barueri</b></li>
+        <li><span>Tipo</span><b>Apartamento decorado</b></li>
+        <li><span>Destaques</span><b>Cozinha gourmet · Living integrado</b></li>
+        <li><span>Valor</span><b>Sob consulta</b></li>
+      </ul>
+      <p class="note">Fotos reais do imóvel na galeria abaixo</p>
+    </div>
+  </article>
+</section>
+
+<style>
+.gal{padding-bottom:clamp(70px,10vw,140px)}
+.track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 max(5vw,20px)}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 clamp(260px,34vw,440px);scroll-snap-align:start;margin:0}
+.slide .im{aspect-ratio:3/4;overflow:hidden;border:1px solid var(--line)}
+.slide img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.slide:hover img{transform:scale(1.04)}
+.slide figcaption{text-transform:uppercase;letter-spacing:.12em;font-size:11px;color:var(--mute);padding-top:12px}
+.gctl{display:flex;align-items:center;gap:20px;margin-top:28px}
+.bar{flex:1;height:1px;background:var(--line);position:relative}
+.bar i{position:absolute;left:0;top:-1px;height:3px;width:25%;background:var(--wine-ink);transition:left .3s}
+.arrow{width:44px;height:44px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer;font-size:18px}
+.arrow:hover{border-color:var(--wine-ink);color:var(--wine-ink)}
+</style>
+<section id="galeria" class="gal" aria-label="Galeria de fotos">
+  <div class="track" id="track" tabindex="0"></div>
+  <div class="wrap gctl">
+    <button class="arrow" id="prev" aria-label="Foto anterior">←</button>
+    <div class="bar"><i id="barFill"></i></div>
+    <button class="arrow" id="next" aria-label="Próxima foto">→</button>
+  </div>
+</section>
+
+<style>
+.portrait{background:linear-gradient(90deg,var(--soft),light-dark(#d9d5cf,#262422));overflow:hidden}
+.portrait .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,80px);align-items:center;padding-block:clamp(60px,8vw,110px)}
+.portrait .txt{display:grid;gap:22px;justify-items:start}
+.portrait .ph{aspect-ratio:1;overflow:hidden;max-width:460px;justify-self:end;width:100%}
+.portrait .ph img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05)}
+.sig{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:26px;color:var(--wine-ink);margin:0}
+@media(max-width:760px){.portrait .wrap{grid-template-columns:1fr}.portrait .ph{order:-1;justify-self:center}}
+</style>
+<section id="selma" class="portrait">
+  <div class="wrap">
+    <div class="txt reveal">
+      <h2>Atendimento assinado<br>por Selma Melo</h2>
+      <p class="lead">À frente da S&amp;M Consultoria e Negócios, Selma conduz cada negociação de forma pessoal: entende o momento da família, seleciona apenas imóveis que fazem sentido e acompanha visita, proposta e documentação com discrição.</p>
+      <p class="sig">Selma Melo</p>
+      <a class="btn" href="#contato">Falar com a Selma</a>
+    </div>
+    <div class="ph reveal"><img src="img/selma.jpg" alt="Retrato da corretora Selma Melo" loading="lazy"></div>
+  </div>
+</section>
+
+<style>
+.serv{padding-block:clamp(70px,10vw,140px)}
+.serv h2{text-align:center;margin-bottom:clamp(40px,5vw,64px)}
+.sgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
+.sgrid div{padding:32px 24px;border-bottom:1px solid var(--line);border-right:1px solid var(--line)}
+.sgrid div:last-child{border-right:0}
+.sgrid h3{font-size:14px;letter-spacing:.14em;color:var(--wine-ink);margin-bottom:12px}
+.sgrid p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:900px){.sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.sgrid div:nth-child(2){border-right:0}}
+@media(max-width:520px){.sgrid{grid-template-columns:1fr}.sgrid div{border-right:0}}
+</style>
+<section class="wrap serv">
+  <h2 class="reveal">Como a S&amp;M trabalha</h2>
+  <div class="sgrid reveal">
+    <div><h3>Escuta</h3><p>Uma conversa para entender rotina, família, prazo e investimento antes de qualquer visita.</p></div>
+    <div><h3>Curadoria</h3><p>Seleção enxuta de imóveis alinhados ao seu perfil, sem perder tempo com o que não serve.</p></div>
+    <div><h3>Negociação</h3><p>Proposta bem fundamentada e condução transparente entre comprador e vendedor.</p></div>
+    <div><h3>Segurança</h3><p>Acompanhamento da documentação até a assinatura e a entrega das chaves.</p></div>
+  </div>
+</section>
+
+<style>
+.loc{background:var(--soft)}
+.loc .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(32px,6vw,90px);align-items:center;padding-block:clamp(70px,10vw,130px)}
+.loc .txt{display:grid;gap:22px;justify-items:start}
+.map{aspect-ratio:5/4;width:100%;color:var(--ink)}
+.map text{font:400 11px Jost,sans-serif;letter-spacing:.12em;text-transform:uppercase;fill:var(--mute)}
+.map .pin text{fill:var(--wine-ink)}
+.cap{font-size:12px;color:var(--mute);font-style:italic;margin:8px 0 0;text-align:right}
+@media(max-width:760px){.loc .wrap{grid-template-columns:1fr}}
+</style>
+<section id="alphaville" class="loc">
+  <div class="wrap">
+    <div class="txt reveal">
+      <h2>Alphaville</h2>
+      <p class="lead">Ruas arborizadas, segurança, boas escolas, gastronomia e serviços a poucos minutos. Um dos endereços mais desejados da Grande São Paulo para morar ou investir.</p>
+      <a class="btn" href="#contato">Quero conhecer</a>
+    </div>
+    <div class="reveal">
+      <svg class="map" viewBox="0 0 500 400" role="img" aria-label="Mapa ilustrativo de Alphaville com os dois imóveis marcados">
+        <g fill="none" stroke="currentColor" stroke-opacity=".28" stroke-width="1.2">
+          <path d="M0 300 C120 270 200 330 320 290 S470 230 500 250"/>
+          <path d="M60 0 C90 120 70 220 120 400"/>
+          <path d="M260 0 C250 100 290 180 270 400"/>
+          <path d="M0 120 C150 140 330 90 500 130"/>
+          <path d="M380 0 C400 140 360 260 430 400"/>
+          <path d="M0 210 C100 200 180 230 260 205" stroke-dasharray="4 5"/>
+        </g>
+        <g fill="currentColor" fill-opacity=".09">
+          <ellipse cx="170" cy="60" rx="26" ry="18"/><ellipse cx="330" cy="200" rx="30" ry="20"/><ellipse cx="450" cy="330" rx="22" ry="15"/><ellipse cx="40" cy="360" rx="28" ry="18"/>
+        </g>
+        <g class="pin" transform="translate(196 176)">
+          <circle r="22" fill="#5b2a2c" fill-opacity=".14"/><circle r="6" fill="#5b2a2c"/><text x="14" y="-14">Oka Mamoré</text>
+        </g>
+        <g class="pin" transform="translate(326 112)">
+          <circle r="22" fill="#5b2a2c" fill-opacity=".14"/><circle r="6" fill="#5b2a2c"/><text x="-150" y="-14">Gramercy Park</text>
+        </g>
+        <text x="20" y="290">Alphaville</text>
+        <text x="300" y="380">Barueri · SP</text>
+      </svg>
+      <p class="cap">Mapa ilustrativo, sem escala</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--wine);color:#f6ece9}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:end;padding-block:clamp(80px,10vw,140px)}
+.contact h2{font-size:clamp(22px,2.6vw,30px)}
+.contact .lead{color:#e3cfcb}
+form{display:grid;gap:22px}
+label{display:grid;gap:4px;text-transform:uppercase;letter-spacing:.14em;font-size:11px}
+input,textarea{font:300 16px Jost,sans-serif;color:#fff;background:none;border:0;border-bottom:1px solid rgba(255,255,255,.45);padding:8px 0;min-height:44px;border-radius:0}
+textarea{resize:vertical;min-height:80px}
+.radios{display:flex;flex-wrap:wrap;gap:22px;font-size:13px;text-transform:none;letter-spacing:.04em}
+.radios label{display:flex;align-items:center;gap:8px;text-transform:none;font-size:14px;letter-spacing:.04em;min-height:44px}
+.radios input{min-height:0;width:16px;height:16px;accent-color:#f6ece9}
+.contact .btn{color:#fff;border-color:#fff;justify-self:start}
+.contact .btn:hover{background:#fff;color:var(--wine)}
+.out{display:none;gap:10px;border:1px solid rgba(255,255,255,.4);padding:18px}
+.out.show{display:grid}
+.out a{color:#fff}
+@media(max-width:760px){.contact .wrap{grid-template-columns:1fr}}
+</style>
+<section id="contato" class="contact">
+  <div class="wrap">
+    <div class="reveal">
+      <h2>Para mais informações, deixe seus dados e a Selma fala com você.</h2>
+      <p class="lead" style="margin-top:20px">Ou chame direto no WhatsApp: +55 11 97360-2234</p>
+    </div>
+    <form id="form" class="reveal" novalidate>
+      <div class="radios" role="radiogroup" aria-label="Interesse">
+        <label><input type="radio" name="int" value="comprar" checked> Quero comprar</label>
+        <label><input type="radio" name="int" value="vender"> Quero vender</label>
+      </div>
+      <label>Nome<input id="nome" name="nome" autocomplete="name" required></label>
+      <label>Telefone<input id="tel" name="tel" type="tel" autocomplete="tel" inputmode="tel"></label>
+      <label>Imóvel de interesse<input id="imovel" name="imovel" placeholder="Oka Mamoré, Gramercy Park ou outro"></label>
+      <label>Mensagem<textarea id="msg" name="msg" rows="3"></textarea></label>
+      <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+      <div class="out" id="out" role="status"><span>Sua mensagem está pronta.</span><a id="waLink" href="https://wa.me/5511973602234" target="_blank" rel="noopener">Abrir conversa no WhatsApp →</a></div>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{background:var(--char);color:#cfc9c2;padding:64px max(5vw,20px) 40px}
+.ft{max-width:1180px;margin:0 auto;display:grid;gap:36px}
+.ft-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+.ft .logo{font-size:30px;color:#fff}
+.ft .logo small{display:block;font-size:10px;letter-spacing:.3em;margin-top:6px;opacity:.7}
+.ft nav{display:flex;flex-wrap:wrap;gap:22px}
+.ft nav a{text-decoration:none;text-transform:uppercase;letter-spacing:.14em;font-size:11px}
+.ft-bot{border-top:1px solid #3a3633;padding-top:24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:12px;color:#8f877f}
+.wa{position:fixed;right:20px;bottom:20px;z-index:30;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+</style>
+<footer>
+  <div class="ft">
+    <div class="ft-top">
+      <a class="logo" href="#topo">S&amp;M<small>Consultoria e Negócios</small></a>
+      <nav><a href="#sobre">Sobre</a><a href="#imoveis">Imóveis</a><a href="#galeria">Galeria</a><a href="#selma">A corretora</a><a href="#contato">Contato</a><a href="https://www.instagram.com/selma.r.melo/" target="_blank" rel="noopener">Instagram ↗</a></nav>
+    </div>
+    <div class="ft-bot">
+      <span>Selma Melo · S&amp;M Consultoria e Negócios · Alphaville, Barueri-SP</span>
+      <span>WhatsApp +55 11 97360-2234 · @selma.r.melo</span>
+    </div>
+  </div>
+</footer>
+<a class="wa" href="https://wa.me/5511973602234?text=Ol%C3%A1%20Selma%2C%20vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20os%20im%C3%B3veis." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.4-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg>
+</a>
+
+<script>
+{
+const WA='5511973602234';
+const fotos=[
+  ['img/cozinha.jpg','Gramercy Park · Cozinha com ilha','Cozinha integrada com ilha e eletros de embutir'],
+  ['img/sala.jpg','Gramercy Park · Living','Living com painel em madeira e porcelanato'],
+  ['img/estar.jpg','Gramercy Park · Estar e jantar','Vista do estar a partir da ilha da cozinha'],
+  ['img/oka.jpg','Oka Mamoré · Fachada','Fachada do edifício Oka Mamoré']
+];
+const track=document.getElementById('track');
+track.innerHTML=fotos.map(f=>`<figure class="slide"><div class="im"><img src="${f[0]}" alt="${f[2]}" loading="lazy"></div><figcaption>${f[1]}</figcaption></figure>`).join('');
+const slides=[...track.children],fill=document.getElementById('barFill');
+let cur=0;
+const go=i=>{cur=Math.max(0,Math.min(slides.length-1,i));track.scrollTo({left:slides[cur].offsetLeft-track.offsetLeft-parseFloat(getComputedStyle(track).paddingLeft),behavior:'smooth'})};
+document.getElementById('prev').onclick=()=>go(cur-1);
+document.getElementById('next').onclick=()=>go(cur+1);
+track.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}});
+track.addEventListener('scroll',()=>{const max=track.scrollWidth-track.clientWidth;const p=max>0?track.scrollLeft/max:0;fill.style.left=(p*75)+'%';cur=Math.round(p*(slides.length-1))},{passive:true});
+
+const nav=document.getElementById('nav');
+const onScroll=()=>nav.classList.toggle('solid',scrollY>60);
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const menu=document.getElementById('menu'),mb=document.getElementById('menuBtn');
+mb.onclick=()=>{const o=menu.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+menu.querySelectorAll('a').forEach(a=>a.onclick=()=>{menu.classList.remove('open');mb.setAttribute('aria-expanded','false')});
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+document.querySelectorAll('[data-imovel]').forEach(b=>b.addEventListener('click',()=>{document.getElementById('imovel').value=b.dataset.imovel}));
+
+document.getElementById('form').addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim();
+  const nome=v('nome');
+  if(!nome){document.getElementById('nome').focus();return}
+  const int=document.querySelector('input[name=int]:checked').value;
+  let t=`Olá Selma! Sou ${nome} e ${int==='vender'?'quero vender um imóvel':'tenho interesse em comprar'}.`;
+  if(v('imovel'))t+=` Imóvel: ${v('imovel')}.`;
+  if(v('tel'))t+=` Meu telefone: ${v('tel')}.`;
+  if(v('msg'))t+=` ${v('msg')}`;
+  document.getElementById('waLink').href=`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+  document.getElementById('out').classList.add('show');
+});
+}
+</script>
+</body>
+</html>
