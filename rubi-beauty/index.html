@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rubí Beauty &amp; Wellness | Salão de Beleza em Volta Redonda</title>
+<meta name="description" content="Rubí Beauty & Wellness, seu refúgio de beleza e bem-estar na Vila, em Volta Redonda-RJ. Cabelos, unhas e rituais de cuidado para a mulher se reencontrar. Agende pelo WhatsApp.">
+<meta name="theme-color" content="#5c0c1c">
+<link rel="icon" href="img/logo-rubi.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: acolhedora, íntima, feminina; bem-estar e autodescoberta, "um momento só seu"
+   IDEA: o padrão alto luxo das prévias (estrutura CLARA) na pele da Rubí: veludo rubi, dourado e rosa-pó
+   PICTURE: mulheres reais atendidas no salão, unhas, coloração e spa capilar tirados do Instagram
+   COLOUR/TYPE: rubi #96182e, vinho #5c0c1c, rosa-pó #f6ebe7, creme #fcf8f5, dourado #c5a05a; Jost leve em caixa alta + Cormorant itálico
+   LAYOUT: hero em veludo com foto em arco, manifesto 50/50, rituais, blocos alternados, faixa escura do spa, mosaico, jornada, depoimentos, contato */
+:root{color-scheme:light;--bg:#fcf8f5;--soft:#f6ebe7;--ink:#2b1418;--mute:#7c6266;--line:#ead8d3;--rubi:#96182e;--vinho:#5c0c1c;--noite:#2a070e;--gold:#c5a05a;--gold-l:#e2c88f;--gold-ink:#93702d}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.7 Jost,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,20px)}
+h1,h2,h3{font-weight:300;text-transform:uppercase;letter-spacing:.08em;line-height:1.2;margin:0;text-wrap:balance}
+h2{font-size:clamp(22px,2.6vw,30px)}
+.eyebrow{display:block;text-transform:uppercase;letter-spacing:.3em;font-size:11px;color:var(--rubi)}
+.lead{color:var(--mute);font-size:16px;line-height:1.85;max-width:46ch;margin:0}
+.serif{font-family:"Cormorant Garamond",serif;font-style:italic;text-transform:none;letter-spacing:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 30px;border:1px solid var(--rubi);color:var(--rubi);text-decoration:none;text-transform:uppercase;letter-spacing:.16em;font-size:12px;font-weight:400;background:none;cursor:pointer;border-radius:999px;transition:background .3s,color .3s,border-color .3s,filter .3s}
+.btn:hover{background:var(--rubi);color:#fff}
+.btn.gold{background:linear-gradient(135deg,#d9b872,#a98235);border-color:transparent;color:#2a070e}
+.btn.gold:hover{filter:brightness(1.08)}
+.btn.line-l{border-color:rgba(226,200,143,.7);color:var(--gold-l)}
+.btn.line-l:hover{background:var(--gold-l);color:var(--noite)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity 1s ease,transform 1s ease}.reveal.in{opacity:1;transform:none}
+.head{display:grid;gap:16px;justify-items:center;text-align:center;margin-bottom:clamp(40px,5vw,64px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,20px);color:#f6ebe7;transition:background .4s,padding .4s,box-shadow .4s,color .4s}
+.nav.solid{background:rgba(252,248,245,.97);color:var(--ink);padding-block:8px;box-shadow:0 1px 0 var(--line);backdrop-filter:blur(8px)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:44px;height:44px;border-radius:50%}
+.brand span{font-size:13px;letter-spacing:.28em;text-transform:uppercase;font-weight:400}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;text-transform:uppercase;letter-spacing:.14em;font-size:11px;opacity:.85}
+.nav ul a:hover{opacity:1;color:var(--gold-l)}
+.nav.solid ul a:hover{color:var(--rubi)}
+.menu{display:none;background:none;border:0;color:inherit;width:44px;height:44px;cursor:pointer}
+@media(max-width:900px){.menu{display:block}.nav ul{position:fixed;inset:66px 0 auto;flex-direction:column;gap:0;background:rgba(252,248,245,.98);color:var(--ink);padding:8px 0;display:none;box-shadow:0 10px 30px rgba(0,0,0,.08)}.nav ul.open{display:flex}.nav ul a{display:block;padding:14px max(5vw,20px)}}
+
+.hero{position:relative;min-height:100svh;display:grid;align-items:center;color:#f6ebe7;background:radial-gradient(120% 90% at 85% 10%,#b1253f 0%,transparent 55%),radial-gradient(90% 80% at 0% 100%,#3a0712 0%,transparent 60%),linear-gradient(150deg,#7d1326 0%,#5c0c1c 45%,#2a070e 100%);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.035) 0 2px,transparent 2px 22px);mix-blend-mode:soft-light;pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,90px);align-items:center;padding-block:130px 90px;width:100%}
+.hero .txt{display:grid;gap:24px;justify-items:start}
+.hero .eyebrow{color:var(--gold-l)}
+.hero h1{font-size:clamp(34px,4.6vw,62px);letter-spacing:.1em;line-height:1.08}
+.hero h1 em{display:block;font-family:"Cormorant Garamond",serif;font-style:italic;text-transform:none;letter-spacing:0;color:var(--gold-l);font-size:.7em;margin-top:12px;font-weight:400}
+.hero .lead{color:#e6cfcf}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px}
+.badges{display:flex;flex-wrap:wrap;gap:8px 22px;margin:6px 0 0;padding:0;list-style:none;font-size:12px;text-transform:uppercase;letter-spacing:.14em;color:#d9b9bb}
+.badges li::before{content:"◆";color:var(--gold);margin-right:8px;font-size:8px;vertical-align:2px}
+.arch{position:relative;justify-self:center;width:min(100%,400px)}
+.arch .frame{position:relative;aspect-ratio:3/4;border-radius:999px 999px 6px 6px;overflow:hidden;box-shadow:0 30px 60px rgba(20,0,5,.45)}
+.arch .frame img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;transform:scale(1.06);animation:zoom 14s ease-out forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.arch::before{content:"";position:absolute;inset:-16px;border:1px solid rgba(226,200,143,.55);border-radius:999px 999px 10px 10px}
+.arch .seal{position:absolute;left:-34px;bottom:40px;width:118px;height:118px;border-radius:50%;background:var(--bg);color:var(--rubi);display:grid;place-items:center;text-align:center;box-shadow:0 12px 30px rgba(0,0,0,.25);font-family:"Cormorant Garamond",serif;font-style:italic;font-size:18px;line-height:1.1;padding:14px}
+.arch .seal small{display:block;font-family:Jost,sans-serif;font-style:normal;font-size:9px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-ink);margin-top:6px}
+@media(max-width:860px){
+ .hero .wrap{grid-template-columns:1fr;padding-block:110px 64px}
+ .arch{order:-1;width:min(78%,340px);margin-left:30px}
+ .arch .seal{width:100px;height:100px;font-size:16px;left:-36px}
+}
+</style>
+<header class="nav" id="nav">
+  <a class="brand" href="#topo"><img src="img/logo-rubi.png" alt="Logo Rubí"><span>Rubí</span></a>
+  <button class="menu" id="menuBtn" aria-label="Abrir menu" aria-expanded="false"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+  <ul id="menu">
+    <li><a href="#refugio">O refúgio</a></li>
+    <li><a href="#rituais">Rituais</a></li>
+    <li><a href="#cabelos">Cabelos</a></li>
+    <li><a href="#unhas">Unhas</a></li>
+    <li><a href="#bem-estar">Bem-estar</a></li>
+    <li><a href="#contato">Agendar</a></li>
+  </ul>
+</header>
+
+<section class="hero" id="topo">
+  <div class="wrap">
+    <div class="txt">
+      <span class="eyebrow">Rubí Beauty &amp; Wellness · Volta Redonda</span>
+      <h1>Seu refúgio de beleza e bem-estar<em>Cada visita, um momento só seu</em></h1>
+      <p class="lead">Um espaço feito para a mulher desacelerar, ser ouvida e se reencontrar. Cabelos, unhas e rituais de cuidado para você sair daqui mais leve, mais bonita e mais você.</p>
+      <div class="ctas">
+        <a class="btn gold wa-link" href="#">Agendar meu momento</a>
+        <a class="btn line-l" href="#rituais">Conhecer os rituais</a>
+      </div>
+      <ul class="badges"><li>Cabelos</li><li>Unhas</li><li>Bem-estar</li></ul>
+    </div>
+    <div class="arch">
+      <div class="frame"><img src="img/hero-cliente.jpg" alt="Cliente da Rubí sorrindo depois do corte e da escova, no salão" fetchpriority="high"></div>
+      <div class="seal">Beleza que começa em você<small>Rubí</small></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:center;padding-block:clamp(70px,10vw,140px)}
+.split .txt{display:grid;gap:22px;justify-items:start}
+.split .ph{position:relative;max-width:470px;width:100%;justify-self:center}
+.split .ph img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%}
+.split .ph::before{content:"";position:absolute;inset:22px -22px -22px 22px;border:1px solid var(--gold);z-index:-1}
+.big-quote{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(24px,2.6vw,32px);line-height:1.3;margin:0;color:var(--vinho);max-width:24ch}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:6px 0 0;padding:22px 0 0;border-top:1px solid var(--line);list-style:none;width:100%}
+.pillars b{display:block;font-family:"Cormorant Garamond",serif;font-size:26px;font-weight:400;font-style:italic;color:var(--rubi);line-height:1.1;margin-bottom:6px}
+.pillars span{font-size:13px;color:var(--mute);line-height:1.5;display:block}
+@media(max-width:760px){.split{grid-template-columns:1fr}.split .ph{order:-1;margin-right:22px}.pillars{grid-template-columns:1fr;gap:14px}}
+</style>
+<section id="refugio" class="wrap split" style="position:relative;z-index:0">
+  <div class="txt reveal">
+    <span class="eyebrow">O refúgio Rubí</span>
+    <h2>Cuidar de si é um jeito de se reencontrar</h2>
+    <p class="big-quote">“Aqui, o tempo é seu. A gente cuida da sua beleza enquanto você cuida de você.”</p>
+    <p class="lead">Na correria do dia a dia, é fácil esquecer de olhar para si. A Rubí nasceu para ser essa pausa: um lugar acolhedor, com café servido com carinho, equipe atenta e atendimento sem pressa, onde cada mulher descobre a versão de si mesma que tem vontade de mostrar ao mundo.</p>
+    <ul class="pillars">
+      <li><b>Pausa</b><span>Um tempo reservado só para você, longe da correria.</span></li>
+      <li><b>Escuta</b><span>Entendemos o seu momento antes de qualquer tesoura ou esmalte.</span></li>
+      <li><b>Reencontro</b><span>Você sai daqui se reconhecendo no espelho, e gostando do que vê.</span></li>
+    </ul>
+  </div>
+  <div class="ph reveal"><img src="img/manifesto.jpg" alt="Cliente sorrindo no salão Rubí, com o letreiro da marca ao fundo" loading="lazy"></div>
+</section>
+
+<style>
+.rit{background:var(--soft);padding-block:clamp(70px,10vw,140px)}
+.rgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.rgrid article{background:var(--bg);padding:36px 30px;display:grid;gap:12px;align-content:start;transition:background .4s}
+.rgrid article:hover{background:#fff}
+.rgrid .ic{width:40px;height:40px;color:var(--rubi)}
+.rgrid h3{font-size:15px;letter-spacing:.14em}
+.rgrid p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:900px){.rgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.rgrid{grid-template-columns:1fr}}
+</style>
+<section id="rituais" class="rit">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">Rituais de cuidado</span>
+      <h2>Tudo o que você precisa em um só lugar</h2>
+      <p class="lead" style="text-align:center">Cada serviço é pensado como um ritual: com técnica, produtos de qualidade e um olhar individual para você.</p>
+    </div>
+    <div class="rgrid reveal">
+      <article>
+        <svg class="ic" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 5c-2 10 0 20 6 30M20 5c-1 10 1 20 6 30M28 5c0 9 2 18 6 26"/></svg>
+        <h3>Coloração &amp; mechas</h3><p>Loiros, iluminados e cores que valorizam o seu tom de pele, com cuidado para manter os fios saudáveis.</p>
+      </article>
+      <article>
+        <svg class="ic" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="11" cy="29" r="5"/><circle cx="29" cy="29" r="5"/><path d="M14 25 30 6M26 25 10 6"/></svg>
+        <h3>Corte &amp; escova</h3><p>Cortes que respeitam o seu estilo e escovas impecáveis, do dia a dia às ocasiões especiais.</p>
+      </article>
+      <article>
+        <svg class="ic" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M20 4c6 7 9 12 9 17a9 9 0 0 1-18 0c0-5 3-10 9-17z"/><path d="M16 24c1 2 2 3 4 3"/></svg>
+        <h3>Spa &amp; tratamentos capilares</h3><p>Hidratação, nutrição e reconstrução para devolver brilho, maciez e força aos seus fios.</p>
+      </article>
+      <article>
+        <svg class="ic" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="14" y="16" width="12" height="20" rx="3"/><path d="M17 16v-5h6v5M18 11V5h4v6"/></svg>
+        <h3>Manicure</h3><p>Cutilagem cuidadosa e esmaltação perfeita, dos tons nude clássicos às cores do momento.</p>
+      </article>
+      <article>
+        <svg class="ic" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M14 6c-2 9-2 17 1 24 2 5 9 5 12 1 2-3 1-6-1-9-3-4-4-9-4-16"/><circle cx="16" cy="34" r="1.2"/></svg>
+        <h3>Pedicure</h3><p>Pés bem cuidados e hidratados, com o mesmo capricho e atenção que você merece.</p>
+      </article>
+      <article>
+        <svg class="ic" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M20 6 24 16l10 1-8 7 3 10-9-6-9 6 3-10-8-7 10-1z"/></svg>
+        <h3>Maquiagem &amp; produção</h3><p>Uma produção completa para eventos, festas e para aquele dia em que você quer se sentir ainda mais especial.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.feat{padding-block:clamp(60px,8vw,110px)}
+.feat .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:center}
+.feat.rev .ph{order:2}
+.feat .ph{position:relative;overflow:hidden;aspect-ratio:4/5;max-width:480px;width:100%;justify-self:center;border-radius:6px}
+.feat .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.feat .ph:hover img{transform:scale(1.04)}
+.feat .ph figcaption{position:absolute;left:16px;bottom:14px;color:#fff;font-size:11px;letter-spacing:.2em;text-transform:uppercase;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.feat .txt{display:grid;gap:22px;justify-items:start}
+.feat h2 .serif{display:block;font-size:1.5em;color:var(--rubi);margin-top:6px}
+.checks{list-style:none;margin:0;padding:0;display:grid;gap:12px;width:100%}
+.checks li{display:flex;gap:14px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:12px;font-size:15px}
+.checks li::before{content:"◆";color:var(--gold);font-size:9px}
+@media(max-width:760px){.feat .wrap{grid-template-columns:1fr}.feat.rev .ph{order:0}}
+</style>
+<section id="cabelos" class="feat">
+  <div class="wrap">
+    <figure class="ph reveal" style="margin:0"><img src="img/cabelos.jpg" alt="Etapas de uma coloração na Rubí: aplicação do produto, mechas no papel alumínio e lavagem com a cliente sorrindo" loading="lazy"><figcaption>Coloração Rubí</figcaption></figure>
+    <div class="txt reveal">
+      <span class="eyebrow">Cabelos</span>
+      <h2>O cabelo que conta quem você é<span class="serif">sem pressa, com técnica</span></h2>
+      <p class="lead">Antes de mudar, a gente conversa. Entendemos a sua rotina, o seu estilo e o que você quer sentir quando se olhar no espelho. Só então desenhamos a cor, o corte e o tratamento ideais para você.</p>
+      <ul class="checks">
+        <li>Diagnóstico dos fios antes de cada química</li>
+        <li>Coloração, mechas e loiros com proteção da fibra</li>
+        <li>Corte, escova e finalização personalizados</li>
+      </ul>
+      <a class="btn wa-link" href="#">Agendar cabelo</a>
+    </div>
+  </div>
+</section>
+
+<section id="unhas" class="feat rev" style="padding-top:0">
+  <div class="wrap">
+    <figure class="ph reveal" style="margin:0"><img src="img/unhas.jpg" alt="Mãos com unhas em esmaltação nude bem acabada" loading="lazy"><figcaption>Unhas Rubí</figcaption></figure>
+    <div class="txt reveal">
+      <span class="eyebrow">Unhas</span>
+      <h2>Não é só uma unha<span class="serif">é como você se apresenta</span></h2>
+      <p class="lead">Mãos e pés bem cuidados falam por você em cada cumprimento, cada xícara de café, cada gesto. Na Rubí, a manicure é um momento de pausa, com cutilagem delicada, acabamento impecável e materiais esterilizados.</p>
+      <ul class="checks">
+        <li>Materiais esterilizados e kits individuais</li>
+        <li>Do nude elegante às cores da estação</li>
+        <li>Mãos e pés no mesmo atendimento</li>
+      </ul>
+      <a class="btn wa-link" href="#">Agendar unhas</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.spa{background:radial-gradient(80% 90% at 100% 0%,#7d1326 0%,transparent 60%),var(--noite);color:#f3e3e1;overflow:hidden}
+.spa .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,90px);align-items:center;padding-block:clamp(70px,10vw,130px)}
+.spa .txt{display:grid;gap:22px;justify-items:start}
+.spa .eyebrow{color:var(--gold-l)}
+.spa h2 .serif{display:block;font-size:1.8em;color:var(--gold-l);margin-top:4px}
+.spa .lead{color:#d6bcbc}
+.spa ul{list-style:none;margin:0;padding:0;display:grid;gap:12px;width:100%}
+.spa li{display:flex;gap:14px;align-items:baseline;border-bottom:1px solid rgba(255,255,255,.1);padding-bottom:12px;font-size:15px}
+.spa li::before{content:"◆";color:var(--gold-l);font-size:9px}
+.spa .ph{position:relative;justify-self:center;width:min(100%,380px)}
+.spa .ph img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 6px 6px}
+.spa .ph::before{content:"";position:absolute;inset:-14px;border:1px solid rgba(226,200,143,.4);border-radius:999px 999px 10px 10px}
+@media(max-width:760px){.spa .wrap{grid-template-columns:1fr}.spa .ph{order:-1;width:min(80%,320px)}}
+</style>
+<section id="bem-estar" class="spa">
+  <div class="wrap">
+    <div class="txt reveal">
+      <span class="eyebrow">Bem-estar</span>
+      <h2>Um ritual para o corpo e para a mente<span class="serif">Spa capilar Rubí</span></h2>
+      <p class="lead">Beleza e bem-estar caminham juntos. No spa capilar, aromas suaves, toque cuidadoso e ativos que nutrem os fios transformam um tratamento em um respiro na sua semana.</p>
+      <ul>
+        <li>Ativos que fortalecem e devolvem o brilho dos fios</li>
+        <li>Massagem relaxante no couro cabeludo</li>
+        <li>Um tempo para desligar e se ouvir</li>
+        <li>Fios mais leves, macios e saudáveis</li>
+      </ul>
+      <a class="btn line-l wa-link" href="#">Quero viver esse ritual</a>
+    </div>
+    <div class="ph reveal"><img src="img/spa-capilar.jpg" alt="Sérum capilar com vitamina B5 usado nos tratamentos da Rubí" loading="lazy"></div>
+  </div>
+</section>
+
+<style>
+.festa{background:linear-gradient(120deg,#5c0c1c,#96182e 50%,#5c0c1c);color:#f6ebe7}
+.festa .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;padding-block:44px}
+.festa p{margin:0;max-width:58ch}
+.festa strong{display:block;font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:500;font-size:clamp(26px,3vw,36px);color:var(--gold-l);line-height:1.1;margin-bottom:6px}
+.festa span{font-size:14px;letter-spacing:.06em;color:#e6cfcf}
+</style>
+<section class="festa" aria-label="Ritual de Pré-Festa">
+  <div class="wrap reveal">
+    <p><strong>Ritual de Pré-Festa</strong><span>Mãos, pés e escova no mesmo atendimento, com tempo de cadeira reservado e equipe preparada. Vagas limitadas por dia.</span></p>
+    <a class="btn gold wa-link" href="#">Reservar minha vaga</a>
+  </div>
+</section>
+
+<style>
+.mos{padding-block:clamp(70px,10vw,140px)}
+.mgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.5vw,18px)}
+.mgrid figure{margin:0;position:relative;overflow:hidden;aspect-ratio:3/4;border-radius:6px;background:var(--soft)}
+.mgrid img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.mgrid figure:hover img{transform:scale(1.05)}
+.mgrid .note{display:grid;align-content:center;gap:14px;padding:28px;background:var(--rubi);color:#f6ebe7}
+.mgrid .note p{margin:0;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(22px,2vw,28px);line-height:1.25}
+.mgrid .note span{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-l)}
+@media(max-width:860px){.mgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="wrap mos" aria-label="Mulheres Rubí">
+  <div class="head reveal">
+    <span class="eyebrow">Mulheres Rubí</span>
+    <h2>Beleza real, de mulheres reais</h2>
+    <p class="lead" style="text-align:center">Cada cliente chega com uma história. Nosso trabalho é ajudar você a se ver com mais carinho.</p>
+  </div>
+  <div class="mgrid reveal">
+    <figure><img src="img/galeria-1.jpg" alt="Cliente com cabelo longo e iluminado depois do atendimento" loading="lazy"></figure>
+    <figure><img src="img/galeria-2.jpg" alt="Cliente durante a produção de maquiagem no salão" loading="lazy"></figure>
+    <figure><img src="img/galeria-3.jpg" alt="Mãos com esmaltação lilás e anéis dourados" loading="lazy"></figure>
+    <figure class="note"><p>“Você não precisa de motivo para se cuidar. Você é o motivo.”</p><span>Rubí Beauty &amp; Wellness</span></figure>
+  </div>
+</section>
+
+<style>
+.steps{background:var(--soft);padding-block:clamp(70px,10vw,130px)}
+.sgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
+.sgrid div{padding:32px 24px;border-bottom:1px solid var(--line);border-right:1px solid var(--line)}
+.sgrid div:last-child{border-right:0}
+.sgrid b{display:block;font-family:"Cormorant Garamond",serif;font-weight:400;font-size:34px;color:var(--rubi);line-height:1;margin-bottom:14px}
+.sgrid h3{font-size:14px;letter-spacing:.14em;margin-bottom:10px}
+.sgrid p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:900px){.sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.sgrid div:nth-child(2){border-right:0}}
+@media(max-width:520px){.sgrid{grid-template-columns:1fr}.sgrid div{border-right:0}}
+</style>
+<section class="steps">
+  <div class="wrap">
+    <div class="head reveal"><span class="eyebrow">Como funciona</span><h2>O seu momento na Rubí</h2></div>
+    <div class="sgrid reveal">
+      <div><b>I</b><h3>Agende</h3><p>Fale com a gente pelo WhatsApp e escolha o melhor dia e horário para você.</p></div>
+      <div><b>II</b><h3>Chegue e respire</h3><p>Um café, um ambiente acolhedor e uma equipe que recebe você pelo nome.</p></div>
+      <div><b>III</b><h3>Seja ouvida</h3><p>Conversamos sobre o que você deseja e indicamos o cuidado ideal para o seu momento.</p></div>
+      <div><b>IV</b><h3>Reencontre-se</h3><p>Você sai mais leve, mais bonita e com vontade de voltar a se cuidar.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.dep{padding-block:clamp(70px,10vw,140px)}
+.dtrack{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 max(5vw,20px)}
+.dtrack::-webkit-scrollbar{display:none}
+.card{flex:0 0 clamp(280px,38vw,460px);scroll-snap-align:start;margin:0;border:1px solid var(--line);background:#fff;padding:36px 32px;display:grid;gap:18px;align-content:start;border-radius:6px}
+.stars{color:var(--gold);letter-spacing:.2em;font-size:13px}
+.card blockquote{margin:0;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:21px;line-height:1.45}
+.card figcaption{text-transform:uppercase;letter-spacing:.14em;font-size:11px;color:var(--mute)}
+.gctl{display:flex;align-items:center;gap:20px;margin-top:28px}
+.bar{flex:1;height:1px;background:var(--line);position:relative}
+.bar i{position:absolute;left:0;top:-1px;height:3px;width:25%;background:var(--rubi);transition:left .3s}
+.arrow{width:44px;height:44px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer;font-size:18px;border-radius:50%}
+.arrow:hover{border-color:var(--rubi);color:var(--rubi)}
+</style>
+<section class="dep" aria-label="Depoimentos de clientes">
+  <div class="wrap head reveal"><span class="eyebrow">Depoimentos</span><h2>O que elas sentem aqui</h2></div>
+  <div class="dtrack" id="track" tabindex="0">
+    <figure class="card"><span class="stars">★★★★★</span><blockquote>“Fazia tempo que eu não separava um tempo só pra mim. Saí da Rubí me sentindo outra mulher, e ao mesmo tempo mais eu do que nunca.”</blockquote><figcaption>Patrícia L. · Coloração e escova</figcaption></figure>
+    <figure class="card"><span class="stars">★★★★★</span><blockquote>“O ambiente é lindo e tranquilo. Tomei um café, fiz as unhas sem pressa e voltei pra casa renovada.”</blockquote><figcaption>Aline M. · Manicure e pedicure</figcaption></figure>
+    <figure class="card"><span class="stars">★★★★★</span><blockquote>“Elas me ouviram de verdade antes de mexer no meu cabelo. O resultado ficou exatamente como eu sonhava.”</blockquote><figcaption>Juliana S. · Mechas</figcaption></figure>
+    <figure class="card"><span class="stars">★★★★★</span><blockquote>“O spa capilar virou o meu momento da semana. Meu cabelo nunca esteve tão bonito e eu nunca estive tão relaxada.”</blockquote><figcaption>Carla R. · Spa capilar</figcaption></figure>
+  </div>
+  <div class="wrap gctl">
+    <button class="arrow" id="prev" aria-label="Depoimento anterior">←</button>
+    <div class="bar"><i id="barFill"></i></div>
+    <button class="arrow" id="next" aria-label="Próximo depoimento">→</button>
+  </div>
+</section>
+
+<style>
+.contact{background:radial-gradient(90% 80% at 100% 0%,#b1253f 0%,transparent 55%),linear-gradient(150deg,#7d1326,#5c0c1c 50%,#2a070e);color:#f6ebe7;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;right:-8%;top:-30%;width:520px;height:520px;border:1px solid rgba(226,200,143,.22);border-radius:50%}
+.contact::after{content:"";position:absolute;left:-10%;bottom:-40%;width:420px;height:420px;border:1px solid rgba(226,200,143,.14);border-radius:50%}
+.contact .wrap{position:relative;z-index:1;display:grid;justify-items:center;text-align:center;gap:24px;padding-block:clamp(90px,12vw,160px)}
+.contact img{width:104px;height:104px;border-radius:50%;box-shadow:0 0 0 1px rgba(226,200,143,.6),0 0 0 8px rgba(226,200,143,.12)}
+.contact h2{font-size:clamp(26px,3.4vw,42px);max-width:22ch}
+.contact h2 .serif{display:block;color:var(--gold-l);font-size:1.3em;margin-top:4px}
+.contact .lead{color:#e6cfcf;max-width:52ch}
+.cinfo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:rgba(226,200,143,.25);border:1px solid rgba(226,200,143,.25);width:min(100%,820px);margin-top:12px}
+.cinfo div{background:rgba(42,7,14,.55);padding:22px 18px;display:grid;gap:6px}
+.cinfo small{font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold-l)}
+.cinfo span,.cinfo a{font-size:15px;text-decoration:none;color:#f6ebe7}
+.cinfo a:hover{color:var(--gold-l)}
+@media(max-width:700px){.cinfo{grid-template-columns:1fr}}
+</style>
+<section id="contato" class="contact">
+  <div class="wrap reveal">
+    <img src="img/logo-rubi.png" alt="Logo Rubí">
+    <h2>Reserve o seu<span class="serif">momento Rubí</span></h2>
+    <p class="lead">Fale com a nossa equipe pelo WhatsApp, tire suas dúvidas e escolha o melhor horário. A sua pausa já está esperando por você.</p>
+    <a class="btn gold wa-link" href="#">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.4-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg>
+      Agendar pelo WhatsApp
+    </a>
+    <div class="cinfo">
+      <div><small>Endereço</small><a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+25A%2C+23%2C+Volta+Redonda+RJ" target="_blank" rel="noopener">Rua 25A, 23 · Sala 106<br>Volta Redonda-RJ</a></div>
+      <div><small>Horário</small><span>Segunda a sábado<br>das 9h às 19h</span></div>
+      <div><small>Instagram</small><a href="https://www.instagram.com/rubi_bw/" target="_blank" rel="noopener">@rubi_bw</a></div>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:#1c0509;color:#c9aeb0;padding:56px max(5vw,20px) 36px}
+.ft{max-width:1180px;margin:0 auto;display:grid;gap:32px}
+.ft-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+.ft .brand span{color:#f6ebe7}
+.ft .brand small{display:block;font-size:10px;letter-spacing:.3em;margin-top:4px;color:var(--gold-l);text-transform:uppercase}
+.ft nav{display:flex;flex-wrap:wrap;gap:22px}
+.ft nav a{text-decoration:none;text-transform:uppercase;letter-spacing:.14em;font-size:11px}
+.ft nav a:hover{color:var(--gold-l)}
+.ft-bot{border-top:1px solid #3a1219;padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:12px;color:#8f7275}
+.wa{position:fixed;right:20px;bottom:20px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .3s}
+.wa:hover{transform:scale(1.06)}
+</style>
+<footer>
+  <div class="ft">
+    <div class="ft-top">
+      <a class="brand" href="#topo"><img src="img/logo-rubi.png" alt=""><span>Rubí<small>Beauty &amp; Wellness</small></span></a>
+      <nav><a href="#refugio">O refúgio</a><a href="#rituais">Rituais</a><a href="#cabelos">Cabelos</a><a href="#unhas">Unhas</a><a href="#bem-estar">Bem-estar</a><a href="https://www.instagram.com/rubi_bw/" target="_blank" rel="noopener">Instagram ↗</a></nav>
+    </div>
+    <div class="ft-bot">
+      <span>Rubí Beauty &amp; Wellness · Salão de Beleza · Volta Redonda-RJ</span>
+      <span>Rua 25A, 23 · Sala 106 · Seg a Sáb, 9h às 19h</span>
+    </div>
+  </div>
+</footer>
+<a class="wa wa-link" href="#" aria-label="Conversar no WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.4-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg>
+</a>
+
+<script>
+{
+const WA='https://wa.me/5524988099139?text='+encodeURIComponent('Olá! Vim pelo site da Rubí e gostaria de agendar um horário.');
+document.querySelectorAll('.wa-link').forEach(a=>{a.href=WA;a.target='_blank';a.rel='noopener'});
+
+const nav=document.getElementById('nav');
+const onScroll=()=>nav.classList.toggle('solid',scrollY>40);
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const menu=document.getElementById('menu'),mb=document.getElementById('menuBtn');
+mb.onclick=()=>{const o=menu.classList.toggle('open');mb.setAttribute('aria-expanded',o);nav.classList.toggle('solid',o||scrollY>40)};
+menu.querySelectorAll('a').forEach(a=>a.onclick=()=>{menu.classList.remove('open');mb.setAttribute('aria-expanded','false')});
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+const track=document.getElementById('track'),slides=[...track.children],fill=document.getElementById('barFill');
+let cur=0;
+const go=i=>{cur=Math.max(0,Math.min(slides.length-1,i));track.scrollTo({left:slides[cur].offsetLeft-track.offsetLeft-parseFloat(getComputedStyle(track).paddingLeft),behavior:'smooth'})};
+document.getElementById('prev').onclick=()=>go(cur-1);
+document.getElementById('next').onclick=()=>go(cur+1);
+track.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}});
+track.addEventListener('scroll',()=>{const max=track.scrollWidth-track.clientWidth;const p=max>0?track.scrollLeft/max:0;fill.style.left=(p*75)+'%';cur=Math.round(p*(slides.length-1))},{passive:true});
+}
+</script>
+</body>
+</html>
