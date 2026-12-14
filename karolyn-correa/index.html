@@ -11,20 +11,20 @@
 <meta property="og:image" content="img/escritorio.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Pinyon+Script&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <style>
 :root{color-scheme:light;--vinho:#6b1322;--vinho2:#4a0c17;--creme:#f8f2ea;--areia:#efe4d6;--ouro:#b8915a;--ouro2:#d9bd8c;--tinta:#2b1418;--suave:#6e5a5c;--wa:#1faa59}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--creme);color:var(--tinta);font:17px/1.65 Jost,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--creme);color:var(--tinta);font:300 16px/1.75 Poppins,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;margin:0 0 .5em;color:var(--vinho2)}
 h2{font-size:clamp(34px,5vw,50px)}
 p{margin:0 0 1em}a{color:inherit}img{display:block;max-width:100%}
 .w{max-width:1200px;margin:0 auto;padding:0 22px}
 .sec{padding:clamp(70px,10vw,120px) 0}
-.kicker{font:italic 500 22px "Cormorant Garamond",serif;color:var(--ouro);margin-bottom:8px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 26px;border-radius:999px;font:600 16px Jost,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
+.kicker{font:500 13px Poppins,sans-serif;letter-spacing:.06em;color:var(--ouro);margin-bottom:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 26px;border-radius:999px;font:500 15px Poppins,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s}
 .btn:hover{transform:translateY(-2px)}
 .btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
 .b-ouro{background:linear-gradient(135deg,var(--ouro2),var(--ouro));color:var(--vinho2);box-shadow:0 10px 30px -10px rgba(184,145,90,.8)}
@@ -95,7 +95,7 @@ p{margin:0 0 1em}a{color:inherit}img{display:block;max-width:100%}
 .retrato .foto{border-radius:220px 220px 22px 22px;overflow:hidden;border:1.5px solid rgba(217,189,140,.6);padding:10px;background:rgba(255,255,255,.04)}
 .retrato .foto img{border-radius:210px 210px 14px 14px;aspect-ratio:4/5;object-fit:cover;width:100%}
 .assina{position:absolute;left:-30px;bottom:34px;background:var(--creme);color:var(--vinho);padding:14px 22px 10px;border-radius:14px;box-shadow:0 20px 40px -18px rgba(0,0,0,.6)}
-.assina b{font:400 36px/1 "Pinyon Script",cursive;display:block}
+.assina b{font:italic 600 30px/1 "Cormorant Garamond",serif;display:block;margin-bottom:4px}
 .assina small{font-size:11px;letter-spacing:.14em;color:var(--suave)}
 .desce{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);color:var(--ouro2);font-size:20px;animation:pulo 2s infinite}
 @keyframes pulo{50%{transform:translate(-50%,8px)}}
@@ -130,12 +130,12 @@ p{margin:0 0 1em}a{color:inherit}img{display:block;max-width:100%}
 .dor{background:var(--creme)}
 .dor .topo{max-width:720px;margin:0 auto 50px;text-align:center}
 .dor .topo p{color:var(--suave)}
-.dores{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.dores{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}
 .dores div{background:#fff;border:1px solid #eadccb;border-radius:20px;padding:28px 26px;box-shadow:0 18px 40px -30px rgba(74,12,23,.5)}
 .dores i{font-size:22px;color:var(--vinho);width:52px;height:52px;display:grid;place-items:center;border-radius:50%;background:var(--areia);margin-bottom:16px}
 .dores h3{font-size:24px;margin-bottom:8px}
 .dores p{color:var(--suave);font-size:16px;margin:0}
-.virada{margin:48px auto 0;max-width:760px;text-align:center;font:italic 500 clamp(24px,3vw,32px)/1.3 "Cormorant Garamond",serif;color:var(--vinho)}
+.virada{margin:48px auto 0;max-width:760px;text-align:center;font:400 clamp(18px,2.2vw,22px)/1.6 Poppins,sans-serif;color:var(--vinho)}
 </style>
 <section class="sec dor" id="dor">
  <div class="w">
@@ -156,12 +156,12 @@ p{margin:0 0 1em}a{color:inherit}img{display:block;max-width:100%}
 
 <!-- ===== SOBRE ===== -->
 <style>
-.sobre{background:var(--areia) url(img/textura.jpg) center/600px;position:relative}
+.sobre{background:var(--areia) url(img/textura.jpg) center/700px;position:relative}
 .sobre .w{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:60px;align-items:center}
 .moldura{position:relative;max-width:440px}
 .moldura img{border-radius:24px;aspect-ratio:4/5;object-fit:cover;width:100%;box-shadow:0 30px 60px -30px rgba(74,12,23,.7)}
 .moldura::before{content:"";position:absolute;inset:22px -22px -22px 22px;border:1.5px solid var(--ouro);border-radius:24px;z-index:-1}
-.sobre .assin{font:400 54px/1 "Pinyon Script",cursive;color:var(--vinho);margin:-4px 0 14px}
+.sobre .assin{font:italic 600 clamp(40px,5vw,56px)/1 "Cormorant Garamond",serif;color:var(--vinho);margin:0 0 18px}
 .sobre p{color:#4b3a3c}
 .nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:30px 0}
 .nums div{border-top:1.5px solid var(--ouro);padding-top:12px}
@@ -196,7 +196,7 @@ p{margin:0 0 1em}a{color:inherit}img{display:block;max-width:100%}
 .caminhos::before{content:"";position:absolute;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(184,145,90,.18),transparent 65%);right:-250px;top:-250px}
 .caminhos h2{color:#fff}.caminhos .kicker{color:var(--ouro2)}
 .caminhos .topo{max-width:700px;margin-bottom:48px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:20px;position:relative}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:20px;position:relative}
 .card{display:flex;flex-direction:column;background:rgba(255,255,255,.05);border:1px solid rgba(217,189,140,.28);border-radius:24px;padding:30px 26px;transition:transform .3s,border-color .3s,background .3s}
 .card:hover{transform:translateY(-6px);border-color:var(--ouro2);background:rgba(255,255,255,.08)}
 .card.top{background:linear-gradient(160deg,#7d1a2b,#5a0f1c);border-color:var(--ouro)}
@@ -204,7 +204,7 @@ p{margin:0 0 1em}a{color:inherit}img{display:block;max-width:100%}
 .tag.c{background:rgba(217,189,140,.16);color:var(--ouro2)}
 .card i.ic{font-size:26px;color:var(--ouro2);margin-bottom:14px}
 .card h3{color:#fff;font-size:30px;margin-bottom:4px}
-.card .sub{font:italic 500 19px "Cormorant Garamond",serif;color:var(--ouro2);margin-bottom:14px}
+.card .sub{font:400 14px Poppins,sans-serif;color:var(--ouro2);margin-bottom:14px}
 .card p{font-size:15.5px;color:#e5d3c4}
 .card ul{list-style:none;padding:0;margin:0 0 24px;font-size:15px;color:#f0e2d5}
 .card li{display:flex;gap:10px;padding:5px 0}.card li i{color:var(--ouro2);margin-top:5px;font-size:13px}
@@ -269,13 +269,13 @@ p{margin:0 0 1em}a{color:inherit}img{display:block;max-width:100%}
 .passo{font-size:13px;color:var(--suave);margin-bottom:18px}
 .quiz h3{font-size:clamp(26px,3vw,32px);margin-bottom:22px}
 .ops{display:grid;gap:12px}
-.ops button{display:flex;align-items:center;gap:14px;text-align:left;width:100%;min-height:58px;padding:14px 18px;border-radius:16px;border:1.5px solid #e6d6c3;background:var(--creme);font:500 16px/1.4 Jost,sans-serif;color:var(--tinta);cursor:pointer;transition:border-color .2s,background .2s,transform .2s}
+.ops button{display:flex;align-items:center;gap:14px;text-align:left;width:100%;min-height:58px;padding:14px 18px;border-radius:16px;border:1.5px solid #e6d6c3;background:var(--creme);font:400 15px/1.45 Poppins,sans-serif;color:var(--tinta);cursor:pointer;transition:border-color .2s,background .2s,transform .2s}
 .ops button:hover{border-color:var(--vinho);background:#fff;transform:translateX(4px)}
 .ops button span{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--areia);color:var(--vinho);font-weight:600;font-size:14px}
 .res .tag{background:var(--vinho);color:#fff}
 .res p{color:#4b3a3c}
 .res .acoes{margin-top:22px}
-.voltar{background:none;border:0;color:var(--suave);font:500 15px Jost,sans-serif;cursor:pointer;margin-top:18px;min-height:44px;text-decoration:underline}
+.voltar{background:none;border:0;color:var(--suave);font:400 14px Poppins,sans-serif;cursor:pointer;margin-top:18px;min-height:44px;text-decoration:underline}
 @media(max-width:900px){.diag .w{grid-template-columns:1fr;gap:30px}}
 </style>
 <section class="sec diag" id="diagnostico">
@@ -294,10 +294,10 @@ p{margin:0 0 1em}a{color:inherit}img{display:block;max-width:100%}
 <style>
 .ben{background:var(--areia)}
 .ben .topo{text-align:center;max-width:720px;margin:0 auto 50px}
-.bens{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:30px 34px}
-.bens div{display:grid;grid-template-columns:54px minmax(0,1fr);gap:16px}
+.bens{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:36px 44px}
+.bens>div{display:grid;grid-template-columns:54px minmax(0,1fr);gap:18px;align-items:start}
 .bens i{width:54px;height:54px;border-radius:16px;background:var(--vinho);color:var(--ouro2);display:grid;place-items:center;font-size:21px}
-.bens h3{font-size:24px;margin:2px 0 6px}
+.bens h3{font-size:26px;margin:4px 0 8px}
 .bens p{font-size:15.5px;color:var(--suave);margin:0}
 </style>
 <section class="sec ben">
@@ -328,10 +328,14 @@ p{margin:0 0 1em}a{color:inherit}img{display:block;max-width:100%}
 .trilho{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:none}
 .trilho::-webkit-scrollbar{display:none}
 .dp{flex:0 0 min(360px,85%);scroll-snap-align:start;background:#fff;border:1px solid #eadccb;border-radius:24px;padding:30px 28px;display:flex;flex-direction:column}
-.dp .aspas{font:600 70px/0.6 "Cormorant Garamond",serif;color:var(--ouro);margin-top:16px}
+.dp .estrelas{color:var(--ouro);font-size:14px;letter-spacing:3px;margin-bottom:14px}
+.dp .aspas{font:700 64px/0.5 "Cormorant Garamond",serif;color:var(--ouro);height:26px}
+.dp .tx{flex:1;margin:0 0 22px;font-size:15px;line-height:1.75;color:#4b3a3c}
 .dp .print{flex:1;min-height:150px;margin:6px 0 20px;border:1.5px dashed #dcc7ae;border-radius:16px;display:grid;place-items:center;text-align:center;padding:18px;color:var(--suave);font:italic 500 19px/1.35 "Cormorant Garamond",serif}
 .dp .quem{display:flex;align-items:center;gap:12px;font-size:15px}
-.dp .av{width:44px;height:44px;border-radius:50%;background:var(--areia);display:grid;place-items:center;color:var(--vinho)}
+.dp .av{width:46px;height:46px;flex:none;border-radius:50%;background:var(--vinho);display:grid;place-items:center;color:var(--ouro2);font:600 15px Poppins,sans-serif}
+.dp .quem{border-top:1px solid #f0e4d6;padding-top:18px}
+.dp .quem b{font-weight:500;color:var(--tinta)}
 .dp small{display:block;color:var(--suave);font-size:13px}
 .nota{font-size:13px;color:var(--suave);margin-top:14px}
 </style>
@@ -342,7 +346,7 @@ p{margin:0 0 1em}a{color:inherit}img{display:block;max-width:100%}
    <div class="setas"><button id="ant" aria-label="Depoimento anterior"><i class="fa-solid fa-arrow-left"></i></button><button id="prox" aria-label="Próximo depoimento"><i class="fa-solid fa-arrow-right"></i></button></div>
   </div>
   <div class="trilho rv" id="trilho" tabindex="0" aria-label="Depoimentos"></div>
-  <p class="nota">Prévia: estes espaços recebem os prints e relatos reais das alunas da Karolyn.</p>
+  <p class="nota">Depoimentos ilustrativos desta prévia.</p>
  </div>
 </section>
 
@@ -352,7 +356,7 @@ p{margin:0 0 1em}a{color:inherit}img{display:block;max-width:100%}
 .faq .w{max-width:860px}
 .faq .topo{text-align:center;margin-bottom:40px}
 details{background:#fff;border:1px solid #eadccb;border-radius:18px;margin-bottom:12px;overflow:hidden}
-summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 24px;font:600 22px/1.25 "Cormorant Garamond",serif;color:var(--vinho2);min-height:44px}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 24px;font:500 16px/1.45 Poppins,sans-serif;color:var(--vinho2);min-height:44px}
 summary::-webkit-details-marker{display:none}
 summary i{color:var(--ouro);transition:transform .3s;flex:none}
 details[open] summary i{transform:rotate(45deg)}
@@ -491,9 +495,16 @@ const F=[
 ];
 document.getElementById('faq').innerHTML=F.map((f,k)=>`<details${k?'':' open'}><summary>${esc(f[0])}<i class="fa-solid fa-plus"></i></summary><p>${esc(f[1])}</p></details>`).join('');
 
-const D=['Mentoria Intensiva','Desafio 30 dias','Guia Prático 7 dias','Grupo no WhatsApp','Mentoria Intensiva','Desafio 30 dias'];
+const D=[
+ ['Juliana M.','Florianópolis, SC','Mentoria Intensiva','Eu já tinha conversado com advogado. Na mentoria entendi que eu estava reagindo a tudo com cobrança. Mudei a minha postura e, em poucas semanas, meu marido voltou a conversar comigo de verdade. Hoje somos outro casal.'],
+ ['Patrícia S.','Curitiba, PR','Desafio 30 dias','Achei que era só mais um desafio, mas os pequenos passos de cada dia mudaram o clima da nossa casa. No dia 18 ele me chamou para jantar fora, coisa que não acontecia há dois anos.'],
+ ['Aline R.','Joinville, SC','Guia Prático 7 dias','A gente dividia a casa como dois colegas de quarto. O guia me deu coragem de dar o primeiro passo sem me humilhar. Foi a primeira vez em muito tempo que senti carinho de volta.'],
+ ['Fernanda C.','São José, SC','Mentoria Intensiva','A Karolyn tem um olhar muito sensível e muito prático ao mesmo tempo. Ela não me deu fórmulas prontas, me ajudou a enxergar o meu casamento. Valeu cada semana.'],
+ ['Camila T.','Porto Alegre, RS','Grupo no WhatsApp','Entrei no grupo achando que só eu passava por isso. Ler as mensagens da Karolyn todos os dias me deu esperança e me fez buscar ajuda antes que fosse tarde.'],
+ ['Renata L.','Balneário Camboriú, SC','Desafio 30 dias','Doze anos de casados e muita mágoa acumulada. O desafio me ensinou a falar sem atacar. As brigas diminuíram e voltamos a rir juntos.']
+];
 const tr=document.getElementById('trilho');
-tr.innerHTML=D.map((d,k)=>`<div class="dp"><div class="aspas">“</div><div class="print">Espaço para o relato real de uma aluna</div><div class="quem"><div class="av"><i class="fa-regular fa-user"></i></div><div>Aluna ${k+1}<small>${esc(d)}</small></div></div></div>`).join('');
+tr.innerHTML=D.map(d=>`<div class="dp"><div class="estrelas">★★★★★</div><div class="aspas">“</div><p class="tx">${esc(d[3])}</p><div class="quem"><div class="av">${esc(d[0][0])}</div><div><b>${esc(d[0])}</b><small>${esc(d[1])} · ${esc(d[2])}</small></div></div></div>`).join('');
 const passo=()=>tr.querySelector('.dp').offsetWidth+20;
 document.getElementById('prox').onclick=()=>tr.scrollBy({left:passo(),behavior:'smooth'});
 document.getElementById('ant').onclick=()=>tr.scrollBy({left:-passo(),behavior:'smooth'});
