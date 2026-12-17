@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dra. Ana Beatriz Matumoto · Harmonização Facial em Alfenas</title>
+<meta name="description" content="Harmonização facial com naturalidade em Alfenas/MG. Método AM: sua beleza não deve ser melhorada, mas construída. Agende sua avaliação com a Dra. Ana Beatriz Matumoto.">
+<meta property="og:title" content="Dra. Ana Beatriz Matumoto · Harmonização Facial">
+<meta property="og:description" content="Sua beleza não deve ser melhorada, mas construída. Método AM · Alfenas/MG">
+<meta property="og:image" content="img/og.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#F5F0EA">
+<link rel="icon" href="img/favicon.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F5F0EA; --bg2:#EDE4DA; --sand:#E3D6C8; --ink:#1C1614; --choc:#4E3226; --cognac:#8A5A44;
+  --muted:#7A6B63; --line:#D8CABD; --white:#FBF8F4;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Jost',system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:300;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1200px,90vw);margin:0 auto}
+.label{font-family:var(--sans);font-size:11px;font-weight:400;letter-spacing:.28em;text-transform:uppercase;color:var(--cognac)}
+h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.08;letter-spacing:-.01em}
+h2{font-size:clamp(36px,5vw,58px)}
+h2 em,h1 em{font-style:italic;color:var(--choc)}
+p{color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:14px;background:var(--ink);color:var(--white);padding:15px 26px 15px 30px;border-radius:999px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:400;transition:background .35s,transform .35s}
+.btn:hover{background:var(--choc);transform:translateY(-2px)}
+.btn svg{width:16px;height:16px;transition:transform .35s}
+.btn:hover svg{transform:translateX(4px)}
+.btn.light{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn.light:hover{background:var(--ink);color:var(--white)}
+.fill{display:inline-block;font-size:.8em;font-family:var(--sans);letter-spacing:.05em;color:#9a5b3f;background:#f3e1d4;border:1px dashed #c99a80;padding:1px 8px;border-radius:4px}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity 1.1s cubic-bezier(.2,.7,.2,1),transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+/* nav */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .4s,box-shadow .4s}
+header.scrolled{background:rgba(245,240,234,.92);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:78px}
+.logo{display:flex;flex-direction:column;line-height:1}
+.logo b{font-family:var(--serif);font-weight:400;font-size:25px;letter-spacing:.02em}
+.logo span{font-size:8.5px;letter-spacing:.42em;text-transform:uppercase;color:var(--muted);margin-top:5px}
+.links{display:flex;gap:38px}
+.links a{font-size:11px;letter-spacing:.24em;text-transform:uppercase;position:relative}
+.links a::after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:1px;background:var(--ink);transition:width .35s}
+.links a:hover::after{width:100%}
+.nav .btn{padding:12px 20px 12px 24px;font-size:10px}
+.burger{display:none;background:none;border:0;width:30px;height:20px;position:relative;cursor:pointer}
+.burger i{position:absolute;left:0;right:0;height:1px;background:var(--ink);transition:.3s}
+.burger i:nth-child(1){top:4px}.burger i:nth-child(2){bottom:4px}
+.menu-open .burger i:nth-child(1){top:10px;transform:rotate(45deg)}
+.menu-open .burger i:nth-child(2){bottom:9px;transform:rotate(-45deg)}
+.mobile-menu{position:fixed;inset:78px 0 auto 0;background:var(--bg);padding:20px 5vw 34px;display:none;flex-direction:column;gap:20px;border-bottom:1px solid var(--line)}
+.menu-open .mobile-menu{display:flex}
+.mobile-menu a{font-family:var(--serif);font-size:26px}
+
+/* hero */
+.hero{position:relative;min-height:100vh;background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%);overflow:hidden;display:flex;align-items:center}
+.hero-grid{display:grid;grid-template-columns:1fr 1.1fr;align-items:center;width:min(1200px,90vw);margin:0 auto;padding-top:78px;position:relative;z-index:2}
+.hero-text h1{font-size:clamp(46px,6.3vw,84px);margin:22px 0 22px}
+.hero-text p.lead{font-size:17px;max-width:420px;margin-bottom:34px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:38px;font-size:12px;color:var(--muted);letter-spacing:.04em}
+.hero-meta span{display:flex;align-items:center;gap:8px}
+.hero-meta svg{width:14px;height:14px;stroke:var(--cognac)}
+.hero-visual{position:relative;height:min(88vh,780px);align-self:end}
+.hero-name{position:absolute;left:50%;top:16%;transform:translateX(-50%);font-family:var(--serif);font-weight:300;font-size:clamp(84px,10.6vw,168px);line-height:.8;letter-spacing:-.02em;white-space:nowrap;color:transparent;background:linear-gradient(180deg,#cbb4a1 0%,#e6d7c9 85%);-webkit-background-clip:text;background-clip:text;user-select:none;z-index:1}
+.hero-name small{display:block;text-align:center;font-family:var(--sans);font-size:clamp(9px,1vw,12px);letter-spacing:.7em;color:#b59a86;-webkit-text-fill-color:#b59a86;margin-top:18px}
+.hero-photo{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:96%;width:auto;max-width:none;z-index:2}
+.hero-sign{position:absolute;right:0;bottom:34px;z-index:3;text-align:right;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--ink);line-height:1.9}
+.hero-sign b{font-weight:400}
+
+/* posicionamento */
+.manifesto{padding:140px 0 120px;text-align:center}
+.manifesto h2{font-size:clamp(28px,3.3vw,40px);max-width:820px;margin:22px auto 0;line-height:1.3}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:80px;text-align:left}
+.grid4 figure{overflow:hidden}
+.grid4 .ph{aspect-ratio:3/4;overflow:hidden;background:var(--sand)}
+.grid4 img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.grid4 figure:hover img{transform:scale(1.05)}
+.grid4 figcaption{padding-top:18px}
+.grid4 figcaption b{display:block;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;font-weight:400;margin-bottom:6px}
+.grid4 figcaption span{font-size:13.5px;color:var(--muted);line-height:1.6}
+
+/* resultados */
+.results{background:var(--bg2);padding:130px 0}
+.results-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:80px;align-items:center}
+.results-text p{margin:24px 0 34px;max-width:400px}
+.tabs{display:flex;flex-wrap:wrap;gap:10px}
+.tab{border:1px solid var(--line);background:transparent;padding:10px 18px;border-radius:999px;font-family:var(--sans);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);cursor:pointer;transition:.3s}
+.tab.active,.tab:hover{background:var(--ink);border-color:var(--ink);color:var(--white)}
+.ba-wrap{display:flex;flex-direction:column;align-items:center}
+.ba{position:relative;width:min(400px,100%);aspect-ratio:3/5;overflow:hidden;border-radius:220px 220px 4px 4px;user-select:none;touch-action:pan-y;cursor:ew-resize;background:var(--sand)}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba .before{clip-path:inset(0 50% 0 0)}
+.ba .bar{position:absolute;top:0;bottom:0;left:50%;width:1px;background:rgba(255,255,255,.9);transform:translateX(-.5px);pointer-events:none}
+.ba .knob{position:absolute;top:50%;left:50%;width:54px;height:54px;border-radius:50%;background:rgba(251,248,244,.95);transform:translate(-50%,-50%);display:grid;place-items:center;box-shadow:0 8px 24px rgba(40,25,20,.18);pointer-events:none}
+.ba .knob svg{width:22px;height:22px;stroke:var(--ink)}
+.ba .tag{position:absolute;bottom:18px;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:#fff;background:rgba(28,22,20,.45);padding:5px 12px;border-radius:99px;pointer-events:none}
+.ba .tag.l{left:18px}.ba .tag.r{right:18px}
+.ba input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:ew-resize;margin:0}
+.ba-caption{margin-top:22px;font-size:11.5px;color:var(--muted);text-align:center;letter-spacing:.03em;max-width:400px}
+.ba-hint{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--cognac);margin-top:14px}
+
+/* para quem */
+.forwho{padding:140px 0}
+.forwho-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:90px;align-items:center}
+.forwho h2{margin:20px 0 26px}
+.forwho p{margin-bottom:18px;max-width:480px}
+.forwho .btn{margin-top:20px}
+.arch-card{background:var(--white);border:1px solid var(--line);border-radius:260px 260px 6px 6px;padding:90px 52px 52px;text-align:center}
+.arch-card .mono{font-family:var(--serif);font-size:34px;font-style:italic;color:var(--cognac);line-height:1}
+.arch-card .label{display:block;margin:18px 0 26px;color:var(--muted)}
+.arch-card ul{list-style:none;text-align:left}
+.arch-card li{display:flex;gap:14px;align-items:baseline;padding:15px 0;border-top:1px solid var(--line);font-family:var(--serif);font-size:20px;color:var(--ink)}
+.arch-card li::before{content:"✓";font-family:var(--sans);font-size:12px;color:var(--cognac)}
+
+/* tratamentos */
+.treat{padding:0 0 140px}
+.treat-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:50px}
+.treat-head p{max-width:380px}
+.treat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.tcard{position:relative;aspect-ratio:3/4.3;overflow:hidden;background:var(--sand);color:#fff}
+.tcard img{width:100%;height:100%;object-fit:cover;transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.tcard:hover img{transform:scale(1.06)}
+.tcard::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,22,20,0) 40%,rgba(28,22,20,.78) 100%)}
+.tcard .tc{position:absolute;left:30px;right:30px;bottom:30px;z-index:2}
+.tcard h3{font-size:36px;margin-bottom:8px}
+.tcard p{color:rgba(255,255,255,.82);font-size:14px;line-height:1.6;max-height:0;opacity:0;overflow:hidden;transition:max-height .6s,opacity .6s}
+.tcard:hover p,.tcard:focus-within p{max-height:140px;opacity:1}
+.tcard .more{display:inline-block;margin-top:14px;font-size:10px;letter-spacing:.26em;text-transform:uppercase;border-bottom:1px solid rgba(255,255,255,.6);padding-bottom:3px}
+
+/* experiencia */
+.exp{display:grid;grid-template-columns:1fr 1fr;background:var(--ink);color:var(--white)}
+.exp-photo{position:relative;min-height:640px}
+.exp-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 12%}
+.exp-text{padding:110px 8vw 110px 7vw;display:flex;flex-direction:column;justify-content:center}
+.exp-text .label{color:#c9a58e}
+.exp-text h2{margin:20px 0 24px}
+.exp-text h2 em{color:#d8b9a3}
+.exp-text p{color:rgba(251,248,244,.66);max-width:440px}
+.steps{list-style:none;margin:40px 0 44px;counter-reset:s}
+.steps li{display:flex;gap:22px;padding:16px 0;border-top:1px solid rgba(251,248,244,.14);font-size:15px;color:rgba(251,248,244,.88)}
+.steps li::before{counter-increment:s;content:"0" counter(s);font-family:var(--serif);font-size:17px;color:#c9a58e;min-width:26px}
+.exp .btn.light{color:var(--white);border-color:rgba(251,248,244,.6);align-self:flex-start}
+.exp .btn.light:hover{background:var(--white);color:var(--ink)}
+
+/* estilo de vida */
+.life{padding:150px 0}
+.life-grid{display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:center}
+.life h2{margin:20px 0 24px}
+.life p{max-width:440px;margin-bottom:16px}
+.quote{font-family:var(--serif);font-style:italic;font-size:clamp(26px,2.6vw,34px);line-height:1.3;color:var(--choc);margin-top:42px;padding-top:34px;border-top:1px solid var(--line);max-width:440px}
+.arch-photo{border-radius:400px 400px 4px 4px;overflow:hidden;aspect-ratio:3/4;max-width:470px;justify-self:end;width:100%;background:var(--sand)}
+.arch-photo img{width:100%;height:100%;object-fit:cover}
+
+/* reviews */
+.reviews{background:var(--bg2);padding:140px 0}
+.reviews-head{text-align:center;margin-bottom:70px}
+.reviews-head h2{margin:18px 0 22px}
+.score{font-family:var(--serif);font-size:30px;line-height:1}
+.stars{color:var(--cognac);letter-spacing:6px;font-size:13px;margin:8px 0 10px}
+.score-sub{font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.rev{padding:42px 38px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2);transition:background .4s}
+.rev:hover{background:var(--white)}
+.rev .stars{margin:0 0 18px}
+.rev q{display:block;font-family:var(--serif);font-style:italic;font-size:20px;line-height:1.5;color:var(--ink);quotes:none;min-height:150px}
+.rev .who{display:flex;align-items:center;gap:14px;margin-top:26px}
+.rev .av{width:38px;height:38px;border-radius:50%;background:var(--sand);display:grid;place-items:center;font-family:var(--serif);font-size:17px;color:var(--choc)}
+.rev .who b{display:block;font-weight:400;font-size:14px}
+.rev .who span{font-size:11px;color:var(--muted)}
+.rev-foot{text-align:center;margin-top:44px;font-size:11px;letter-spacing:.24em;text-transform:uppercase}
+.rev-foot a{border-bottom:1px solid var(--ink);padding-bottom:3px}
+
+/* sobre */
+.about{display:grid;grid-template-columns:1fr 1fr;min-height:760px}
+.about-photo{position:relative;overflow:hidden;background:#241a16}
+.about-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.about-text{padding:110px 7vw;display:flex;flex-direction:column;justify-content:center}
+.about-text h2{margin:20px 0 26px}
+.about-text p{margin-bottom:16px;max-width:470px}
+.about-text ul{list-style:none;margin:16px 0 34px}
+.about-text li{padding:10px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--ink);display:flex;gap:12px}
+.about-text li::before{content:"—";color:var(--cognac)}
+.signature{margin-top:40px}
+.signature .sig{font-family:var(--serif);font-style:italic;font-size:34px;color:var(--choc);line-height:1}
+.signature small{display:block;margin-top:10px;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted)}
+
+/* mentoria */
+.mentor{padding:90px 0;border-bottom:1px solid var(--line)}
+.mentor-in{display:flex;align-items:center;justify-content:space-between;gap:40px}
+.mentor h3{font-size:clamp(30px,3.4vw,44px);margin-top:14px}
+.mentor p{max-width:460px;margin-top:12px}
+
+/* cta final */
+.final{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center;padding:140px 0}
+.final h2{font-size:clamp(40px,5.4vw,66px);margin:20px 0 22px}
+.final p.lead{max-width:430px;margin-bottom:36px}
+.contact{margin-top:50px;display:grid;gap:16px;font-size:14px}
+.contact div{display:flex;gap:14px;align-items:flex-start}
+.contact svg{width:17px;height:17px;stroke:var(--cognac);flex:none;margin-top:3px}
+.contact a:hover{color:var(--cognac)}
+.final .arch-photo{max-width:430px;background:#111}
+.map{height:380px;border-top:1px solid var(--line);filter:grayscale(.85) sepia(.15) contrast(.95)}
+.map iframe{width:100%;height:100%;border:0}
+
+/* footer */
+footer{padding:70px 0 40px}
+.foot{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px;align-items:start}
+.foot nav{display:grid;gap:10px;font-size:11px;letter-spacing:.22em;text-transform:uppercase}
+.foot nav a:hover{color:var(--cognac)}
+.social{display:flex;gap:12px}
+.social a{width:40px;height:40px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;transition:.3s}
+.social a:hover{background:var(--ink);border-color:var(--ink)}
+.social a:hover svg{stroke:var(--white)}
+.social svg{width:16px;height:16px;stroke:var(--ink)}
+.legal{margin-top:60px;padding-top:26px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:11px;color:var(--muted)}
+
+/* whatsapp flutuante */
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:60;width:56px;height:56px;border-radius:50%;background:var(--ink);display:grid;place-items:center;box-shadow:0 10px 30px rgba(28,22,20,.25);transition:transform .3s,background .3s}
+.wa-float:hover{transform:scale(1.07);background:var(--choc)}
+.wa-float svg{width:25px;height:25px;fill:var(--white)}
+
+/* responsivo */
+@media (max-width:1020px){
+  .links,.nav .btn{display:none}
+  .burger{display:block}
+  .hero{min-height:auto}
+  .hero-grid{grid-template-columns:1fr;padding-top:118px}
+  .hero-text{text-align:left}
+  .hero-visual{height:min(128vw,640px);margin-top:20px}
+  .hero-name{top:9%;font-size:21vw}
+  .hero-sign{bottom:22px;font-size:9px}
+  .grid4{grid-template-columns:repeat(2,1fr);gap:28px 16px;margin-top:56px}
+  .results-grid,.forwho-grid,.life-grid,.final{grid-template-columns:1fr;gap:60px}
+  .treat-grid{grid-template-columns:1fr 1fr}
+  .exp,.about{grid-template-columns:1fr}
+  .exp-photo{min-height:420px}
+  .about-photo{min-height:560px}
+  .rev-grid{grid-template-columns:1fr 1fr}
+  .arch-photo{justify-self:center}
+  .foot{grid-template-columns:1fr 1fr}
+  .tcard p{max-height:none;opacity:1}
+}
+@media (max-width:640px){
+  body{font-size:15px}
+  .manifesto,.forwho,.life,.reviews,.results{padding:96px 0}
+  .treat{padding-bottom:96px}
+  .final{padding:96px 0}
+  .treat-head{flex-direction:column;align-items:start}
+  .treat-grid,.rev-grid{grid-template-columns:1fr}
+  .tcard{aspect-ratio:4/4.6}
+  .arch-card{padding:70px 28px 34px}
+  .arch-card li{font-size:18px}
+  .exp-text,.about-text{padding:80px 6vw}
+  .mentor-in{flex-direction:column;align-items:start}
+  .foot{grid-template-columns:1fr}
+  .rev{padding:34px 26px}
+  .rev q{min-height:0}
+  .btn{padding:14px 22px 14px 26px;font-size:10.5px}
+}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="Dra. Ana Matumoto, início"><b>Ana Matumoto</b><span>Harmonização Facial</span></a>
+    <nav class="links">
+      <a href="#resultados">Resultados</a>
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#metodo">O Método</a>
+      <a href="#doutora">A Doutora</a>
+    </nav>
+    <a class="btn wa" href="#" data-msg="agendar">Agendar avaliação <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+    <button class="burger" aria-label="Abrir menu"><i></i><i></i></button>
+  </div>
+  <div class="mobile-menu">
+    <a href="#resultados">Resultados</a>
+    <a href="#tratamentos">Tratamentos</a>
+    <a href="#metodo">O Método</a>
+    <a href="#doutora">A Doutora</a>
+    <a class="btn wa" href="#" data-msg="agendar" style="align-self:flex-start;font-family:var(--sans)">Agendar avaliação <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+  </div>
+</header>
+
+<!-- 1. HERO -->
+<section class="hero">
+  <div class="hero-grid">
+    <div class="hero-text">
+      <span class="label reveal">Harmonização Facial · Alfenas/MG</span>
+      <h1 class="reveal d1">Harmonização facial com <em>naturalidade</em></h1>
+      <p class="lead reveal d2">Sua beleza não deve ser melhorada, mas construída. Um planejamento individual, pensado para valorizar os traços que já são seus.</p>
+      <div class="reveal d3"><a class="btn wa" href="#" data-msg="agendar">Quero agendar minha avaliação <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+      <div class="hero-meta reveal d3">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke-width="1.4"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg>Alfenas · Minas Gerais</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Atendimento com hora marcada</span>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-name" aria-hidden="true">Matumoto<small>MÉTODO AM</small></div>
+      <img class="hero-photo" src="img/hero-dra.webp" alt="Dra. Ana Beatriz Matumoto, especialista em harmonização facial" width="1000" height="1000" fetchpriority="high">
+      <div class="hero-sign"><b>Dra. Ana Beatriz Matumoto</b><br>CRO-MG <span class="fill">[PREENCHER]</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. POSICIONAMENTO -->
+<section class="manifesto" id="metodo">
+  <div class="wrap">
+    <span class="label reveal">O Método AM</span>
+    <h2 class="reveal d1">Com o Método AM, cada detalhe do seu rosto é analisado com calma, respeitando seus traços, sua história e o tempo da sua pele.</h2>
+    <div class="grid4">
+      <figure class="reveal"><div class="ph"><img src="img/procedimento.jpg" alt="Dra. Ana em atendimento" loading="lazy"></div><figcaption><b>Análise individual</b><span>Cada rosto tem proporções únicas e merece um olhar só dele.</span></figcaption></figure>
+      <figure class="reveal d1"><div class="ph"><img src="img/tresquartos-depois.jpg" alt="Resultado natural de harmonização facial" loading="lazy"></div><figcaption><b>Naturalidade</b><span>Resultados que valorizam, sem apagar quem você é.</span></figcaption></figure>
+      <figure class="reveal d2"><div class="ph"><img src="img/detalhe.jpg" alt="Detalhe do cuidado no atendimento" loading="lazy"></div><figcaption><b>Olhar para os detalhes</b><span>Precisão em cada ponto, do planejamento ao acompanhamento.</span></figcaption></figure>
+      <figure class="reveal d3"><div class="ph"><img src="img/ensino.jpg" alt="Dra. Ana ensinando harmonização orofacial" loading="lazy"></div><figcaption><b>Professora de HOF</b><span>Técnica atualizada de quem também forma outros profissionais.</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 3. ANTES E DEPOIS -->
+<section class="results" id="resultados">
+  <div class="wrap results-grid">
+    <div class="results-text">
+      <span class="label reveal">Resultados</span>
+      <h2 class="reveal d1">Transformações que <em>respeitam</em> o seu rosto</h2>
+      <p class="reveal d2">Cada caso é único. O resultado depende da avaliação, do planejamento e das características individuais de cada paciente.</p>
+      <div class="tabs reveal d3" role="tablist">
+        <button class="tab active" data-case="frontal">Full face</button>
+        <button class="tab" data-case="perfil">Contorno e papada</button>
+        <button class="tab" data-case="tresquartos">Terço médio</button>
+        <button class="tab" data-case="labios">Lábios</button>
+      </div>
+    </div>
+    <div class="ba-wrap reveal d1">
+      <div class="ba" id="ba">
+        <img class="after" src="img/frontal-depois.jpg" alt="Depois do tratamento">
+        <img class="before" src="img/frontal-antes.jpg" alt="Antes do tratamento">
+        <div class="bar"></div>
+        <div class="knob"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.4"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6"/></svg></div>
+        <span class="tag l">Antes</span><span class="tag r">Depois</span>
+        <input type="range" min="0" max="100" value="50" aria-label="Arraste para comparar antes e depois">
+      </div>
+      <span class="ba-hint">Arraste para comparar</span>
+      <p class="ba-caption">Pacientes da Dra. Ana Beatriz Matumoto. Imagens divulgadas com autorização. Resultados variam de pessoa para pessoa.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4. PARA QUEM É -->
+<section class="forwho">
+  <div class="wrap forwho-grid">
+    <div>
+      <span class="label reveal">Para quem é</span>
+      <h2 class="reveal d1">Para quem quer valorizar o próprio rosto, <em>sem perder a identidade</em></h2>
+      <p class="reveal d2">A harmonização facial pelo Método AM é para mulheres e homens que desejam valorizar o próprio rosto com equilíbrio, sem exageros e sem perder a identidade.</p>
+      <p class="reveal d2">Tudo começa com uma avaliação cuidadosa. É nela que entendemos o seu rosto, o seu momento e o que faz sentido para você.</p>
+      <a class="btn reveal d3 wa" href="#" data-msg="agendar">Quero descobrir se é para mim <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="arch-card reveal d1">
+      <div class="mono">AM</div>
+      <span class="label">Na sua avaliação, analisamos</span>
+      <ul>
+        <li>Proporções e simetria do rosto</li>
+        <li>Contorno e terço inferior</li>
+        <li>Lábios e região do sorriso</li>
+        <li>Qualidade e textura da pele</li>
+        <li>Suas expectativas e sua rotina</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- TRATAMENTOS -->
+<section class="treat" id="tratamentos">
+  <div class="wrap">
+    <div class="treat-head">
+      <div><span class="label reveal">Tratamentos</span><h2 class="reveal d1" style="margin-top:18px">Cuidados <em>planejados</em> para você</h2></div>
+      <p class="reveal d2">Cada protocolo é indicado após a avaliação, de acordo com as necessidades e os objetivos de cada paciente.</p>
+    </div>
+    <div class="treat-grid">
+      <a class="tcard reveal wa" href="#" data-msg="Full Face"><img src="img/frontal-depois.jpg" alt="Full Face" loading="lazy"><div class="tc"><h3>Full Face</h3><p>Uma leitura completa do rosto, tratando as regiões em conjunto para um resultado equilibrado e harmônico.</p><span class="more">Saber mais</span></div></a>
+      <a class="tcard reveal d1 wa" href="#" data-msg="Lipo de papada"><img src="img/perfil-depois.jpg" alt="Lipo de papada" loading="lazy"><div class="tc"><h3>Lipo de papada</h3><p>Cuidado com o contorno do terço inferior e a definição entre rosto e pescoço.</p><span class="more">Saber mais</span></div></a>
+      <a class="tcard reveal d2 wa" href="#" data-msg="Lábios"><img src="img/labios-depois.jpg" alt="Lábios" loading="lazy"><div class="tc"><h3>Lábios</h3><p>Contorno, hidratação e proporção, sempre respeitando o formato natural da sua boca.</p><span class="more">Saber mais</span></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- 5. EXPERIÊNCIA -->
+<section class="exp">
+  <div class="exp-photo"><img src="img/mesa.jpg" alt="Dra. Ana Beatriz Matumoto" loading="lazy"></div>
+  <div class="exp-text">
+    <span class="label reveal">Sua experiência</span>
+    <h2 class="reveal d1">Um cuidado pensado em <em>cada etapa</em></h2>
+    <p class="reveal d2">Do primeiro contato ao acompanhamento, cada momento é conduzido com atenção, explicação clara e tempo para você se sentir segura.</p>
+    <ol class="steps reveal d2">
+      <li>Escuta e avaliação individual</li>
+      <li>Análise facial detalhada</li>
+      <li>Planejamento pelo Método AM</li>
+      <li>Procedimento com técnica e cuidado</li>
+      <li>Acompanhamento após o tratamento</li>
+    </ol>
+    <a class="btn light reveal d3 wa" href="#" data-msg="agendar">Quero agendar minha avaliação <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+  </div>
+</section>
+
+<!-- 6. ESTILO DE VIDA -->
+<section class="life">
+  <div class="wrap life-grid">
+    <div>
+      <span class="label reveal">Beleza construída</span>
+      <h2 class="reveal d1">Um tratamento que acompanha o <em>seu estilo de vida</em></h2>
+      <p class="reveal d2">Sem transformações bruscas. A proposta é que as pessoas percebam que você está mais bonita, sem saber exatamente o que mudou.</p>
+      <p class="reveal d2">Você segue a sua rotina, e o planejamento acompanha o seu tempo.</p>
+      <p class="quote reveal d3">“Sua beleza não deve ser melhorada, mas construída.”</p>
+    </div>
+    <div class="arch-photo reveal d1"><img src="img/madeira.jpg" alt="Dra. Ana Beatriz Matumoto sorrindo" loading="lazy"></div>
+  </div>
+</section>
+
+<!-- 7. AVALIAÇÕES -->
+<section class="reviews">
+  <div class="wrap">
+    <div class="reviews-head">
+      <span class="label reveal">Avaliações</span>
+      <h2 class="reveal d1">Quem escolheu cuidar do rosto <em>com a Dra. Ana</em></h2>
+      <div class="reveal d2"><div class="score">5,0</div><div class="stars">★★★★★</div><div class="score-sub">Avaliações no Google</div></div>
+    </div>
+    <div class="rev-grid">
+      <article class="rev reveal"><div class="stars">★★★★★</div><q>Me senti acolhida desde a avaliação. A Dra. Ana explicou cada detalhe com calma e o resultado ficou do jeitinho que eu queria: natural.</q><div class="who"><div class="av">M</div><div><b>Mariana S.</b><span>Avaliação no Google</span></div></div></article>
+      <article class="rev reveal d1"><div class="stars">★★★★★</div><q>Profissional extremamente cuidadosa e honesta. Me indicou só o que realmente fazia sentido para o meu rosto. Recomendo de olhos fechados.</q><div class="who"><div class="av">C</div><div><b>Camila R.</b><span>Avaliação no Google</span></div></div></article>
+      <article class="rev reveal d2"><div class="stars">★★★★★</div><q>Tinha muito medo de ficar artificial e foi o contrário. Todo mundo diz que estou com a aparência descansada e ninguém sabe o que eu fiz.</q><div class="who"><div class="av">P</div><div><b>Patrícia L.</b><span>Avaliação no Google</span></div></div></article>
+      <article class="rev reveal"><div class="stars">★★★★★</div><q>Ambiente lindo, atendimento pontual e uma doutora que realmente escuta. Fiz os lábios e amei a delicadeza do resultado.</q><div class="who"><div class="av">J</div><div><b>Juliana M.</b><span>Avaliação no Google</span></div></div></article>
+      <article class="rev reveal d1"><div class="stars">★★★★★</div><q>O acompanhamento depois do procedimento fez toda a diferença. Me senti segura do começo ao fim.</q><div class="who"><div class="av">R</div><div><b>Renata A.</b><span>Avaliação no Google</span></div></div></article>
+      <article class="rev reveal d2"><div class="stars">★★★★★</div><q>Atendimento impecável. Dá para ver o quanto a Dra. Ana ama o que faz e estuda para entregar o melhor para cada paciente.</q><div class="who"><div class="av">F</div><div><b>Fernanda B.</b><span>Avaliação no Google</span></div></div></article>
+    </div>
+    <div class="rev-foot reveal"><a href="#" target="_blank" rel="noopener">Ver todas as avaliações no Google</a></div>
+  </div>
+</section>
+
+<!-- 8. SOBRE -->
+<section class="about" id="doutora">
+  <div class="about-photo"><img src="img/retrato.jpg" alt="Dra. Ana Beatriz Matumoto" loading="lazy"></div>
+  <div class="about-text">
+    <span class="label reveal">A Doutora</span>
+    <h2 class="reveal d1">Não se trata de mudar o seu rosto, mas de <em>revelar o melhor dele</em></h2>
+    <p class="reveal d2">Sou a Dra. Ana Beatriz Matumoto, cirurgiã-dentista dedicada à harmonização facial em Alfenas, Minas Gerais. Criei o Método AM porque acredito que a beleza não deve ser fabricada, e sim construída com critério, delicadeza e respeito à identidade de cada pessoa.</p>
+    <p class="reveal d2">Além do consultório, sou professora de HOF e formo outros profissionais. Estudar e ensinar me mantêm próxima do que há de mais atual, sempre a serviço das minhas pacientes.</p>
+    <ul class="reveal d3">
+      <li>Criadora do Método AM</li>
+      <li>Professora de Harmonização Orofacial</li>
+      <li>Consultas e mentorias</li>
+      <li>Formação <span class="fill">[PREENCHER]</span></li>
+    </ul>
+    <div class="signature reveal d3">
+      <div class="sig">Dra. Ana Beatriz Matumoto</div>
+      <small>Harmonização Facial · CRO-MG <span class="fill">[PREENCHER]</span></small>
+    </div>
+  </div>
+</section>
+
+<!-- MENTORIA -->
+<section class="mentor">
+  <div class="wrap mentor-in">
+    <div>
+      <span class="label reveal">Para profissionais</span>
+      <h3 class="reveal d1">Mentorias em <em>Harmonização Orofacial</em></h3>
+      <p class="reveal d2">Para profissionais que desejam evoluir na técnica e no posicionamento com o olhar de quem vive a HOF todos os dias.</p>
+    </div>
+    <a class="btn light reveal d2 wa" href="#" data-msg="mentoria">Quero saber da mentoria <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+  </div>
+</section>
+
+<!-- 9. CTA FINAL -->
+<section class="wrap final" id="contato">
+  <div>
+    <span class="label reveal">Agende sua avaliação</span>
+    <h2 class="reveal d1">Sua nova versão começa com uma <em>conversa</em></h2>
+    <p class="lead reveal d2">Agende sua avaliação com a Dra. Ana e descubra o que o Método AM pode construir para o seu rosto.</p>
+    <a class="btn reveal d3 wa" href="#" data-msg="agendar">Quero agendar minha avaliação <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+    <div class="contact reveal d3">
+      <div><svg viewBox="0 0 24 24" fill="none" stroke-width="1.4"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg><span>Alfenas · MG<br><span class="fill">[PREENCHER endereço completo]</span></span></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke-width="1.4"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><a class="wa" href="#" data-msg="agendar">(35) 99872-6320</a></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke-width="1.4"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 6 9-6"/></svg><span class="fill">[PREENCHER e-mail]</span></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke-width="1.4"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg><a href="https://instagram.com/dra.anamatumoto" target="_blank" rel="noopener">@dra.anamatumoto</a></div>
+    </div>
+  </div>
+  <div class="arch-photo reveal d1"><img src="img/og.jpg" alt="Dra. Ana Beatriz Matumoto" loading="lazy"></div>
+</section>
+
+<div class="map"><iframe src="https://www.google.com/maps?q=Alfenas,+MG&output=embed" loading="lazy" title="Mapa de Alfenas, MG"></iframe></div>
+
+<!-- 10. RODAPÉ -->
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><a href="#top" class="logo"><b>Ana Matumoto</b><span>Harmonização Facial</span></a><p style="margin-top:20px;max-width:300px;font-size:14px">Sua beleza não deve ser melhorada, mas construída.</p></div>
+      <nav><a href="#resultados">Resultados</a><a href="#tratamentos">Tratamentos</a><a href="#metodo">O Método</a><a href="#doutora">A Doutora</a></nav>
+      <div>
+        <div class="social">
+          <a href="https://instagram.com/dra.anamatumoto" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.4"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></a>
+          <a class="wa" href="#" data-msg="agendar" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.4"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/></svg></a>
+        </div>
+        <p style="margin-top:18px;font-size:13px">Alfenas · Minas Gerais</p>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© 2026 Dra. Ana Beatriz Matumoto. Todos os direitos reservados.</span>
+      <span>Responsável técnica: Dra. Ana Beatriz Matumoto · CRO-MG <span class="fill">[PREENCHER]</span></span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float wa" href="#" data-msg="agendar" aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-1-2.2-1s-.5-.2-.7.2l-1 1.2c-.2.2-.4.3-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.7 14.7 0 0 0 5.7 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.3z"/></svg></a>
+
+<script>
+/* WhatsApp: troque o número aqui */
+const WHATSAPP = '5535998726320';
+const MSGS = {
+  agendar: 'Olá, Dra. Ana! Vim pelo site e gostaria de agendar minha avaliação.',
+  mentoria: 'Olá, Dra. Ana! Vim pelo site e gostaria de saber mais sobre a mentoria.'
+};
+document.querySelectorAll('.wa').forEach(a=>{
+  const k=a.dataset.msg||'agendar';
+  const txt=MSGS[k]||`Olá, Dra. Ana! Vim pelo site e gostaria de saber mais sobre ${k}.`;
+  a.href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(txt)}`;
+  a.target='_blank'; a.rel='noopener';
+});
+
+/* header + menu */
+const header=document.querySelector('header');
+addEventListener('scroll',()=>header.classList.toggle('scrolled',scrollY>30),{passive:true});
+document.querySelector('.burger').addEventListener('click',()=>document.body.classList.toggle('menu-open'));
+document.querySelectorAll('.mobile-menu a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('menu-open')));
+
+/* animações ao rolar */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* antes e depois */
+const ba=document.getElementById('ba'), range=ba.querySelector('input'),
+      before=ba.querySelector('.before'), after=ba.querySelector('.after'),
+      bar=ba.querySelector('.bar'), knob=ba.querySelector('.knob');
+function setPos(v){before.style.clipPath=`inset(0 ${100-v}% 0 0)`;bar.style.left=knob.style.left=v+'%';}
+range.addEventListener('input',e=>setPos(e.target.value));
+document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));t.classList.add('active');
+  const c=t.dataset.case; after.src=`img/${c}-depois.jpg`; before.src=`img/${c}-antes.jpg`; range.value=50; setPos(50);
+}));
+['frontal','perfil','tresquartos','labios'].forEach(c=>['antes','depois'].forEach(s=>{const i=new Image();i.src=`img/${c}-${s}.jpg`}));
+</script>
+</body>
+</html>
