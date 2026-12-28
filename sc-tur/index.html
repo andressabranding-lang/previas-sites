@@ -308,6 +308,10 @@ dialog.poster button{position:absolute;top:-14px;right:-14px;width:44px;height:4
 .member small{color:var(--muted);font-size:.84rem}
 .stats{display:flex;gap:34px;margin-top:34px;flex-wrap:wrap}
 .stat b{font-family:var(--serif);font-size:2.3rem;color:var(--magenta);font-weight:600;line-height:1;display:block}
+.cadastur{display:flex;gap:14px;align-items:center;margin-top:28px;padding:16px 20px;border-radius:16px;background:#fff;border:1px solid rgba(231,32,99,.22);box-shadow:0 14px 30px -24px rgba(122,12,71,.5);max-width:520px}
+.cadastur svg{flex:none;width:30px;height:30px;stroke:var(--magenta);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.cadastur b{display:block;font-weight:500}
+.cadastur small{color:var(--muted);font-size:.84rem;line-height:1.4;display:block}
 .stat span{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
 
 /* ===== DEPOIMENTOS ===== */
@@ -507,6 +511,7 @@ footer .fp{margin-top:18px;max-width:38ch;font-size:.94rem}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0s!important}
 }
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TravelAgency","name":"SC TUR Agência de Viagem e Assessoria Empresarial","legalName":"Sandra Cristina dos Santos Assessoria e Serviços de Viagens","taxID":"26.627.621/0001-93","url":"https://sc-tur-agencia-de-viagem.vercel.app/","image":"https://sc-tur-agencia-de-viagem.vercel.app/img/og-sctur.jpg","telephone":"+55-11-95817-6516","email":"scturassessoriaempresarial@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Avenida Tenente Marques, 5208 - Mini Shopping Perestrelo","addressLocality":"Santana de Parnaíba","addressRegion":"SP","addressCountry":"BR"},"sameAs":["https://www.instagram.com/sctur_assessoriaempresarial/"]}</script>
 </head>
 <body>
 
@@ -791,6 +796,10 @@ footer .fp{margin-top:18px;max-width:38ch;font-size:.94rem}
         <div class="stat"><b>Brasil</b><span>e exterior</span></div>
         <div class="stat"><b>3 vias</b><span>aéreo, terrestre e mar</span></div>
       </div>
+      <div class="cadastur reveal d4">
+        <svg viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.4 3 8.3 7 10 4-1.7 7-5.6 7-10V6z"/><path d="m9 12 2 2 4-4"/></svg>
+        <span><b>Agência cadastrada no Cadastur</b><small>Ministério do Turismo · Cadastro nº 26.627.621/0001-93 · válido até 05/02/2028</small></span>
+      </div>
     </div>
   </div>
 </section>
@@ -901,14 +910,15 @@ footer .fp{margin-top:18px;max-width:38ch;font-size:.94rem}
       <span class="eyebrow reveal">Contato</span>
       <h2 class="title reveal d1">Vem tomar um café e <em>planejar</em> com a gente.</h2>
       <div class="cinfo">
-        <a class="crow reveal" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Rua+Gabriel+Jorge+Salom%C3%A3o%2C+460+-+Parque+dos+Eucaliptos%2C+Santana+de+Parna%C3%ADba+-+SP"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span><small>Endereço</small><b>Rua Gabriel Jorge Salomão, 460 · Parque dos Eucaliptos · Fazendinha · Santana de Parnaíba - SP</b></span></a>
+        <a class="crow reveal" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Avenida+Tenente+Marques%2C+5208+-+Fazendinha%2C+Santana+de+Parna%C3%ADba+-+SP"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span><small>Endereço</small><b>Avenida Tenente Marques, 5208 (antigo 4724) · Mini Shopping Perestrelo · Fazendinha · Santana de Parnaíba - SP</b></span></a>
         <a class="crow reveal d1 wa-link" data-to="sandra" data-msg="Olá, Sandra! Vim pelo site da SC TUR."><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span><small>WhatsApp · Sandra</small><b>(11) 95817-6516</b></span></a>
         <a class="crow reveal d1 wa-link" data-to="aline" data-msg="Olá, Aline! Vim pelo site da SC TUR."><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span><small>WhatsApp · Aline</small><b>(11) 96317-0327</b></span></a>
         <a class="crow reveal d2" href="mailto:scturassessoriaempresarial@gmail.com"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><small>E-mail</small><b>scturassessoriaempresarial@gmail.com</b></span></a>
         <a class="crow reveal d2" target="_blank" rel="noopener" href="https://www.instagram.com/sctur_assessoriaempresarial/"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg><span><small>Instagram</small><b>@sctur_assessoriaempresarial</b></span></a>
+        <div class="crow reveal d2"><svg viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.4 3 8.3 7 10 4-1.7 7-5.6 7-10V6z"/><path d="m9 12 2 2 4-4"/></svg><span><small>Cadastur · Ministério do Turismo</small><b>Sandra Cristina dos Santos Assessoria e Serviços de Viagens · nº 26.627.621/0001-93</b></span></div>
       </div>
     </div>
-    <div class="map reveal d1"><iframe title="Mapa da SC TUR" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Rua%20Gabriel%20Jorge%20Salom%C3%A3o%2C%20460%2C%20Santana%20de%20Parna%C3%ADba%20-%20SP&z=15&output=embed"></iframe></div>
+    <div class="map reveal d1"><iframe title="Mapa da SC TUR" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Avenida%20Tenente%20Marques%2C%205208%2C%20Fazendinha%2C%20Santana%20de%20Parna%C3%ADba%20-%20SP&z=16&output=embed"></iframe></div>
   </div>
 </section>
 
@@ -930,10 +940,10 @@ footer .fp{margin-top:18px;max-width:38ch;font-size:.94rem}
       </div>
       <div>
         <h4>Fale com a gente</h4>
-        <ul><li><a class="wa-link" data-to="sandra" data-msg="Olá, Sandra! Vim pelo site da SC TUR.">Sandra · (11) 95817-6516</a></li><li><a class="wa-link" data-to="aline" data-msg="Olá, Aline! Vim pelo site da SC TUR.">Aline · (11) 96317-0327</a></li><li>Santana de Parnaíba · SP</li></ul>
+        <ul><li><a class="wa-link" data-to="sandra" data-msg="Olá, Sandra! Vim pelo site da SC TUR.">Sandra · (11) 95817-6516</a></li><li><a class="wa-link" data-to="aline" data-msg="Olá, Aline! Vim pelo site da SC TUR.">Aline · (11) 96317-0327</a></li><li>Av. Tenente Marques, 5208 · Mini Shopping Perestrelo · Fazendinha · Santana de Parnaíba - SP</li></ul>
       </div>
     </div>
-    <div class="fbot"><span>© <span id="yr"></span> SC TUR Agência de Viagem e Assessoria Empresarial. Todos os direitos reservados.</span><span>Site por Andressa Branding</span></div>
+    <div class="fbot"><span>© <span id="yr"></span> SC TUR · Sandra Cristina dos Santos Assessoria e Serviços de Viagens · Cadastur nº 26.627.621/0001-93. Todos os direitos reservados.</span><span>Site por Andressa Branding</span></div>
   </div>
 </footer>
 
